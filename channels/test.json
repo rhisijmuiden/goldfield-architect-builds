@@ -1,0 +1,23 @@
+MEYCIQCyfKg8cKFxlpDX9IUtSGELDRz8Oi1+neM3z2AqM9N/NAIhAP9uixdZcAhcSBoLFp4TIG2bE2Gc30lucPYVu+fPmyBC
+{
+ "game": "goldfield-architect",
+ "channel": "test",
+ "version": "0.6.0",
+ "serial": 1798318936,
+ "date": "2026-12-26",
+ "file": "builds/GoldfieldArchitect-0.6.0-windows.zip",
+ "size": 40989270,
+ "sha256": "3d1e724402e8a170867fdf1c66320d1e7beb82e00b27cf0252e779c1beace5ca",
+ "exe_size": 108312160,
+ "exe_sha256": "54d2bbf0b33fe1a5632178df26df6c1cf049d8234661fbad19ac845bccb05ed5",
+ "notes": {
+  "en": [
+   "Info screen: check for updates, choose production or test, and install from inside the game",
+   "Since 0.5.0: save and load, autosave, a camp with office and workshop, wear and repair"
+  ],
+  "nl": [
+   "Infoscherm: controleren op updates, kiezen tussen productie en test, en installeren vanuit het spel",
+   "Sinds 0.5.0: opslaan en laden, automatisch opslaan, een kamp met kantoor en werkplaats, slijtage en reparatie"
+  ]
+ }
+}

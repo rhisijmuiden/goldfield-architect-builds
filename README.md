@@ -2,7 +2,12 @@
 
 A relaxed, ad-free gold mining management game for Windows. This repository only holds finished builds.
 
-**[Download version 0.5.0 (test)](https://github.com/rhisijmuiden/goldfield-architect-builds/raw/main/builds/GoldfieldArchitect-0.5.0-windows.zip)**, 41 MB
+**[Test: version 0.6.0](https://github.com/rhisijmuiden/goldfield-architect-builds/raw/main/builds/GoldfieldArchitect-0.6.0-windows.zip)**, 41 MB
+
+- Info screen: check for updates, choose production or test, and install from inside the game
+- Since 0.5.0: save and load, autosave, a camp with office and workshop, wear and repair
 
 1. Unpack the zip and start `GoldfieldArchitect.exe`.
 2. The file is not signed, so Windows may warn about an unknown publisher. Choose *More info*, then *Run anyway*.
+
+From version 0.6.0 on the game updates itself: *Info*, then *Check for updates*.
