@@ -1,23 +1,29 @@
-MEYCIQCyfKg8cKFxlpDX9IUtSGELDRz8Oi1+neM3z2AqM9N/NAIhAP9uixdZcAhcSBoLFp4TIG2bE2Gc30lucPYVu+fPmyBC
+MEYCIQDbJ1iCoXDuMgXiY3nJu/2+z7Aws2/foi36c57Bz1ebhwIhAISlSkw9WDte0FRd0HiFL7ii1x5H+lOUBphvsKavspr3
 {
  "game": "goldfield-architect",
  "channel": "test",
- "version": "0.6.0",
- "serial": 1798318936,
+ "version": "0.7.0",
+ "serial": 1798321626,
  "date": "2026-12-26",
- "file": "builds/GoldfieldArchitect-0.6.0-windows.zip",
- "size": 40989270,
- "sha256": "3d1e724402e8a170867fdf1c66320d1e7beb82e00b27cf0252e779c1beace5ca",
- "exe_size": 108312160,
- "exe_sha256": "54d2bbf0b33fe1a5632178df26df6c1cf049d8234661fbad19ac845bccb05ed5",
+ "file": "builds/GoldfieldArchitect-0.7.0-windows.zip",
+ "size": 41225079,
+ "sha256": "daa00280cdb10c3918bf9d67d61a7168c60b112bf767e4770d10ed0678c34c21",
+ "exe_size": 108571976,
+ "exe_sha256": "5dddcfa0d0920a3f6dcbce594b2e758ef4b9b3d199fcaff03b5dfa5ad704f007",
  "notes": {
   "en": [
-   "Info screen: check for updates, choose production or test, and install from inside the game",
-   "Since 0.5.0: save and load, autosave, a camp with office and workshop, wear and repair"
+   "The build menu is now a bar at the bottom, sorted by category",
+   "The site plan shows what work is waiting for, and you can rent a missing grader or roller right from the road",
+   "Machines park in a bay of their own size and drive around each other",
+   "Test drilling: plan holes and see where the gold really is before you dig",
+   "Messages stay on screen until the problem is solved"
   ],
   "nl": [
-   "Infoscherm: controleren op updates, kiezen tussen productie en test, en installeren vanuit het spel",
-   "Sinds 0.5.0: opslaan en laden, automatisch opslaan, een kamp met kantoor en werkplaats, slijtage en reparatie"
+   "Het bouwmenu is nu een balk onderin, per categorie",
+   "Het terreinplan laat zien waar werk op wacht, en een ontbrekende grader of wals huur je direct bij de weg",
+   "Machines parkeren in een vak op maat en rijden om elkaar heen",
+   "Proefboren: plan gaten en zie waar het goud echt zit voordat je graaft",
+   "Meldingen blijven staan tot het probleem is opgelost"
   ]
  }
 }
