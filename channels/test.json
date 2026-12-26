@@ -1,29 +1,29 @@
-MEYCIQDbJ1iCoXDuMgXiY3nJu/2+z7Aws2/foi36c57Bz1ebhwIhAISlSkw9WDte0FRd0HiFL7ii1x5H+lOUBphvsKavspr3
+MEUCIAeIDtjthjuv39iqWN3gbXXPOgkpHhMPo1x0SzThoVHwAiEAmQjEjSx+trCZfqShhYv6mJdj4hthRRx3W6JU6aiSJPc=
 {
  "game": "goldfield-architect",
  "channel": "test",
- "version": "0.7.0",
- "serial": 1798321626,
+ "version": "0.8.0",
+ "serial": 1798324202,
  "date": "2026-12-26",
- "file": "builds/GoldfieldArchitect-0.7.0-windows.zip",
- "size": 41225079,
- "sha256": "daa00280cdb10c3918bf9d67d61a7168c60b112bf767e4770d10ed0678c34c21",
- "exe_size": 108571976,
- "exe_sha256": "5dddcfa0d0920a3f6dcbce594b2e758ef4b9b3d199fcaff03b5dfa5ad704f007",
+ "file": "builds/GoldfieldArchitect-0.8.0-windows.zip",
+ "size": 41242565,
+ "sha256": "7d027db07aafcaaad84c163459011f3566ae362130d3284460cec157e9c93329",
+ "exe_size": 108589656,
+ "exe_sha256": "96559c9cafcc991df42d75ad97488d6979f268995d935d91b45b9c51a8aa084b",
  "notes": {
   "en": [
-   "The build menu is now a bar at the bottom, sorted by category",
-   "The site plan shows what work is waiting for, and you can rent a missing grader or roller right from the road",
-   "Machines park in a bay of their own size and drive around each other",
-   "Test drilling: plan holes and see where the gold really is before you dig",
-   "Messages stay on screen until the problem is solved"
+   "Draw a cut, dump site, stockpile, pond or solar field in any shape, corner by corner",
+   "Turn wash plants and buildings to any angle: hold the button and drag, or use Q, E and R",
+   "Rectangles and machine yards can lie at an angle too",
+   "Ramps, crews, water and the gold estimate follow the shape",
+   "Machines no longer turn back halfway up a ramp"
   ],
   "nl": [
-   "Het bouwmenu is nu een balk onderin, per categorie",
-   "Het terreinplan laat zien waar werk op wacht, en een ontbrekende grader of wals huur je direct bij de weg",
-   "Machines parkeren in een vak op maat en rijden om elkaar heen",
-   "Proefboren: plan gaten en zie waar het goud echt zit voordat je graaft",
-   "Meldingen blijven staan tot het probleem is opgelost"
+   "Teken een cut, dumpplaats, voorraadberg, bekken of zonneveld in elke vorm, hoek voor hoek",
+   "Draai wasplanten en gebouwen in elke stand: knop vasthouden en slepen, of met Q, E en R",
+   "Ook rechthoeken en machineplaatsen kunnen schuin liggen",
+   "Opritten, ploegen, water en de goudschatting volgen de vorm",
+   "Machines keren niet meer halverwege een oprit om"
   ]
  }
 }
