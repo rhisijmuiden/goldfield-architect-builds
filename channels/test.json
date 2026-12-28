@@ -1,29 +1,29 @@
-MEUCIQDOlFZojlsnvsskdlEpO0EcDP06TGMEojeOif94TcrpFQIgHz9mbmw+Yejg8o4VHZEI96zdrQrkJheHmep7gZ87pag=
+MEYCIQD4SwE1+FGUUbSOkZPTgc7Nh0GKzO2Gwi5n+vsx21nP+AIhAIBHhj+HargjWNEIBPUTcjy/HKIPEZUMPRBgQoY2y/Vq
 {
  "game": "goldfield-architect",
  "channel": "test",
- "version": "0.14.0",
- "serial": 1798460625,
+ "version": "0.15.0",
+ "serial": 1798462834,
  "date": "2026-12-28",
- "file": "builds/GoldfieldArchitect-0.14.0-windows.zip",
- "size": 41383674,
- "sha256": "e906fd71c9f823c487be380112dc7604341c5a670c868246687469034616c406",
- "exe_size": 108759728,
- "exe_sha256": "08d3020b18d060b63f3faabdac799472c2d3385c460c706177381391f76b7f1d",
+ "file": "builds/GoldfieldArchitect-0.15.0-windows.zip",
+ "size": 41431665,
+ "sha256": "3abc1ddcc87fe8cdc22edb6a30c7f995aef76d8215ea7e3db9b86b8b1bce2ddf",
+ "exe_size": 108812856,
+ "exe_sha256": "df6dfe42cffb6c387259fb37e98cff1ed183806fb2fab627962111c9ddc6f171",
  "notes": {
   "en": [
-   "Three diesel pumps next to the electric one: on a trailer, as a closed unit and in a container with its own fuel tank. They need no cable",
-   "A pump can end in the river, a pond or a ditch. You draw the ditch, an excavator digs it and the water runs away through it",
-   "You see the water go: out of the pipe, foaming, down the ditch, through a pipe under the road and as a muddy trail into the river",
-   "Trade a pump for a larger one in its panel",
-   "Water in a pit looks like muddy water"
+   "The gold of the week goes on the scales. Any key skips it. Under Gold you choose every day, every week or never",
+   "Now and then there is a nugget in the sluice, and sometimes a big one",
+   "Timelapse: a picture of your mine every hour of daylight, always from the same place. Play the film under Menu or save it as a video",
+   "You can put the camera of the timelapse where you like",
+   "A dozer no longer waits for a pond that it cannot reach"
   ],
   "nl": [
-   "Drie dieselpompen naast de elektrische: op een aanhanger, als gesloten unit en in een container met eigen brandstoftank. Een kabel is niet nodig",
-   "Een pomp kan uitkomen in de rivier, een bekken of een geul. Jij tekent de geul, een graafmachine graaft hem en het water loopt erdoor weg",
-   "Je ziet het water gaan: schuimend uit de pijp, door de geul, via een buis onder de weg en als modderspoor de rivier in",
-   "Ruil een pomp in zijn paneel om voor een grotere",
-   "Water in een put ziet eruit als modderwater"
+   "Het goud van de week gaat op de weegschaal. Met een toets sla je dat over. Bij Goud kies je elke dag, elke week of nooit",
+   "Af en toe ligt er een nugget in de goot, en soms een grote",
+   "Timelapse: elk uur daglicht een foto van je mijn, steeds vanaf dezelfde plek. Speel de film af bij Menu of bewaar hem als video",
+   "Je zet de camera van de timelapse neer waar jij wilt",
+   "Een dozer blijft niet meer wachten op een bekken waar hij niet kan komen"
   ]
  }
 }
