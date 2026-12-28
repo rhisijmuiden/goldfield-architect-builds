@@ -1,27 +1,33 @@
-MEUCIQCR+lRQRyBCxC1vJlbe3QlmOqfo0dmwiR5EQZ+lSTwLBAIgM2zdDtihLiHTmY8bDdxMgSaI3kyX8jY5OZ88v+xlqIo=
+MEUCICKPf8rIg8uORfDehfW6Ljdap+Oz1+FB37+lX1aicRnOAiEAoCRDvGLtEN2i5sAS0CQix9Hk6Y08Fm9R/UhoApX2rO4=
 {
  "game": "goldfield-architect",
  "channel": "test",
- "version": "0.19.0",
- "serial": 1798476784,
+ "version": "0.20.0",
+ "serial": 1798487339,
  "date": "2026-12-28",
- "file": "builds/GoldfieldArchitect-0.19.0-windows.zip",
- "size": 42603473,
- "sha256": "a84cadca6e806395f0e6ebcb5cdba9cd64627823f0faf52803c0ab7ccededcbf",
- "exe_size": 110150248,
- "exe_sha256": "56ba8b6f250c159b1aea36a759ab17b81a03921dc5dc5ce40d7ad83c6481616c",
+ "file": "builds/GoldfieldArchitect-0.20.0-windows.zip",
+ "size": 42638394,
+ "sha256": "0af04f6ea8bb15a397d0641b1d9fafe6998bcd0b1a779ccb902ac3cdf496b395",
+ "exe_size": 110187360,
+ "exe_sha256": "842c62578c33176efaa484bb33d6fafc9f2fb0e106c7c679e238b0718090d971",
  "notes": {
   "en": [
-   "Sound: engines, tracks, wash plants, belts, pumps, the siren and blasts, louder when you zoom in",
-   "The river, wind, rain and birds in the trees, and owls and crickets at night",
-   "Volume for machines, nature and signals in the menu, or everything off",
-   "Animals around the mine: elk, bear, wolves, fox, hares, ravens, an eagle, geese and salmon. They stay away from the works and run from a blast"
+   "Wash plants have fixed couplings: blue for water in, brown for water out and a switch cabinet for power. Draw a pipe near one and it jumps to it",
+   "Older pipes lead themselves to the couplings",
+   "While you draw, every coupling shows its name and the kW it needs: green is connected, orange still waits",
+   "Every building has a switch cabinet with a lamp: green with power, red without",
+   "Power lines in four sizes, from a thin wire on a slim pole to steel towers. They follow the power that goes through them, at no cost",
+   "No poles on roads any more, also when the road comes later. The wires hang higher where they cross one",
+   "No trees on roads any more, also not on roads that were finished already"
   ],
   "nl": [
-   "Geluid: motoren, rupsen, wasplanten, banden, pompen, de sirene en ontploffingen, harder als je inzoomt",
-   "De rivier, wind, regen en vogels in de bomen, en 's nachts uilen en krekels",
-   "Volume voor machines, natuur en signalen in het menu, of alles uit",
-   "Dieren rond de mijn: elanden, een beer, wolven, een vos, hazen, raven, een arend, ganzen en zalm. Ze blijven weg van het werk en vluchten voor een ontploffing"
+   "Wasplanten hebben vaste koppelpunten: blauw voor water in, bruin voor water uit en een schakelkast voor stroom. Trek een leiding in de buurt en hij klikt eraan vast",
+   "Oudere leidingen lopen vanzelf naar de koppelpunten",
+   "Terwijl je tekent staat bij elk koppelpunt de naam en hoeveel kW het nodig heeft: groen is aangesloten, oranje wacht nog",
+   "Elk gebouw heeft een schakelkast met een lamp: groen met stroom, rood zonder",
+   "Stroomleidingen in vier maten, van een dunne draad aan een slanke paal tot stalen masten. Ze volgen het vermogen dat erdoor gaat, zonder kosten",
+   "Geen palen meer op de weg, ook niet als de weg pas later komt. Waar de draden oversteken hangen ze hoger",
+   "Geen bomen meer op de weg, ook niet op wegen die al klaar waren"
   ]
  }
 }
