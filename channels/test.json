@@ -1,29 +1,33 @@
-MEUCIErJ8pBXKA2Gb4C7Txn1xnZSNw76RFHf5cnD/OJsIRIiAiEA43ddy2YF7G8Lva5nodWMdyPFXrg7HHIwIIWx+d+mTpM=
+MEQCIGG0QiTCYv+/nHr60r6VGUfUxqZvwEYlu0C+WKFA/73gAiB3mMObiMwQwr/WFmeDpw341T+cmtTeurs6OU2hOQG60w==
 {
  "game": "goldfield-architect",
  "channel": "test",
- "version": "0.17.0",
- "serial": 1798469682,
+ "version": "0.18.0",
+ "serial": 1798474296,
  "date": "2026-12-28",
- "file": "builds/GoldfieldArchitect-0.17.0-windows.zip",
- "size": 41550157,
- "sha256": "d9fcf70606c7dd91dcafc829fac2cc9b8d7465862bf3c96c7035221df474fb24",
- "exe_size": 108937096,
- "exe_sha256": "cd5552198c9c794c8bd75fed004b1047081970bca6bd67e7722807bd687519ac",
+ "file": "builds/GoldfieldArchitect-0.18.0-windows.zip",
+ "size": 41600291,
+ "sha256": "6315474abcb4796fc26353030b5d28e80c7a879b255cd470b0a265d6fc2471e2",
+ "exe_size": 108989600,
+ "exe_sha256": "c64b4b6e28127fc4b0fbebcfda5c4b3e8809d9dee8a97b9a7e62238b2106aa6f",
  "notes": {
   "en": [
-   "Ledges of hard rock in the ground. Boulders in the grass give them away, and no bucket gets through",
-   "Drill and blast: with your own drill rig, or with a hired crew. The siren goes, everybody leaves the pit, and then it flies",
-   "Mammoth bones in your cut. Call the museum, or sell the pieces and dig on",
-   "Tunnels of old miners and abandoned cabins in the forest. Now and then there is something in them",
-   "A whole skull or skeleton earns you a place in front of the office"
+   "You see the real thing before you build it, green when it fits and orange when it does not. You can turn it first, so a light mast shines where you want it",
+   "Bridges, dams, belts, pipes and cables show themselves before the first click",
+   "A pole powers everything within its circle, so it stands beside a building. Lines go around buildings, also in the mine you already have",
+   "Point out on the edge of a cut where the ramp comes. A road close by is joined to it",
+   "Roads couple to dams and bridges, and crossing roads become a proper crossing. Trucks drive over the dam",
+   "Buildings turn to a road close by and get a drive to it",
+   "A compass at the bottom right. Click it to face north"
   ],
   "nl": [
-   "Banken van harde rots in de grond. Keien in het gras verraden ze, en geen bak komt erdoor",
-   "Boren en opblazen: met je eigen boorwagen of met een ingehuurde springploeg. De sirene gaat, iedereen verlaat de put, en dan vliegt het",
-   "Mammoetbotten in je cut. Bel het museum, of verkoop de losse stukken en graaf door",
-   "Tunnels van oude mijnwerkers en verlaten hutten in het bos. Soms ligt er nog iets in",
-   "Een hele schedel of een heel skelet levert je een pronkstuk voor het kantoor op"
+   "Je ziet het echte ding voordat je het bouwt, groen als het past en oranje als het niet past. Je kunt het eerst draaien, dus een lichtmast schijnt waar jij dat wilt",
+   "Bruggen, dammen, banden, leidingen en kabels zijn al te zien voor de eerste klik",
+   "Een paal geeft stroom aan alles binnen zijn cirkel en staat dus naast een gebouw. Lijnen lopen om gebouwen heen, ook in de mijn die je al hebt",
+   "Wijs op de rand van een cut aan waar de oprit komt. Een weg in de buurt wordt eraan gekoppeld",
+   "Wegen koppelen aan dammen en bruggen, en kruisende wegen worden een echt kruispunt. Vrachtwagens rijden over de dam",
+   "Gebouwen draaien naar een weg in de buurt en krijgen er een oprit naartoe",
+   "Een kompas rechtsonder. Klik erop om naar het noorden te kijken"
   ]
  }
 }
