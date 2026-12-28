@@ -1,31 +1,29 @@
-MEYCIQD6sViWYdTNZWK2HvOtYxkQPwBlFX9Mf+8+FqaZ66JKHAIhAOJSLlXljxK7Q3lJyQwvpU3c5MpP0DUByDMyJLmGhsLa
+MEUCIQDD+ieyFsLpjc+M4tt/tehf8cP11i6/vJQNXSb3562FywIgPj8PTlvsZHZvIFK2kCallNbjp8n4kUCjpEmeiRq7GiU=
 {
  "game": "goldfield-architect",
  "channel": "test",
- "version": "0.9.0",
- "serial": 1798440270,
+ "version": "0.10.0",
+ "serial": 1798442102,
  "date": "2026-12-28",
- "file": "builds/GoldfieldArchitect-0.9.0-windows.zip",
- "size": 41257310,
- "sha256": "fa027d03b3727e56546a24a72b9009bc0c7b3af795eb7a6f267b004b0dada0f2",
- "exe_size": 108604776,
- "exe_sha256": "14b2fc40959474a248a86885430c0fafe1b1661b26806e7420e0fca7de067975",
+ "file": "builds/GoldfieldArchitect-0.10.0-windows.zip",
+ "size": 41263517,
+ "sha256": "a78992b19695d998e76b97c2bdf19ae9a14566029a2568d5cfcb8bf318dad3ca",
+ "exe_size": 108611624,
+ "exe_sha256": "a90e92d0a9db4daad6f568d6e9466cb6e89389b7df0904d396e5efac77ec372f",
  "notes": {
   "en": [
-   "Machines, generators and light towers now burn diesel",
-   "Place a fuel station in three sizes. The supplier keeps it filled, and a larger one pays less per litre",
-   "Fuel trucks bring diesel to whoever runs low. Without one, machines drive to the pump themselves",
-   "Sun and wind save diesel: generators only add what is missing",
-   "Without a station the supplier still helps, for a lot more money",
-   "Existing mines load with full tanks"
+   "Repairs of your own machines take crates of parts from the shelves of a workshop",
+   "Set how much a workshop keeps in stock. New parts take 8 hours, a rush order is quicker and costs more",
+   "Service trucks repair machines where they stand, up to 90%",
+   "A machine that cannot reach the nearest fuel station tries another one",
+   "A machine without a way to the workshop no longer keeps its bay taken"
   ],
   "nl": [
-   "Machines, generatoren en lichttorens verbruiken nu diesel",
-   "Zet een tankstation neer in drie maten. De leverancier houdt het gevuld, en een groter station betaalt minder per liter",
-   "Tankwagens brengen diesel naar wie bijna leeg is. Zonder tankwagen rijden machines zelf naar de pomp",
-   "Zon en wind besparen diesel: generatoren leveren alleen wat er tekortkomt",
-   "Zonder tankstation helpt de leverancier ook, voor veel meer geld",
-   "Bestaande mijnen laden met volle tanks"
+   "Reparaties van je eigen machines kosten kratten onderdelen uit de werkplaats",
+   "Stel in hoeveel een werkplaats op voorraad houdt. Nieuwe onderdelen duren 8 uur, een spoedorder is sneller en duurder",
+   "Servicewagens repareren machines op hun werkplek, tot 90%",
+   "Een machine die het dichtstbijzijnde tankstation niet kan bereiken, probeert een ander",
+   "Een machine zonder weg naar de werkplaats houdt geen plek meer bezet"
   ]
  }
 }
