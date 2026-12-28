@@ -1,29 +1,29 @@
-MEYCIQCZbpwbGcEALdP9Ttlj1OH40Voulpy7JRao+NJR+UfDVwIhAN12FSp3UGQW1aHUv5QXi0U0bEqf08kc9KsDeomPuZwz
+MEUCIQDOlFZojlsnvsskdlEpO0EcDP06TGMEojeOif94TcrpFQIgHz9mbmw+Yejg8o4VHZEI96zdrQrkJheHmep7gZ87pag=
 {
  "game": "goldfield-architect",
  "channel": "test",
- "version": "0.13.0",
- "serial": 1798455861,
+ "version": "0.14.0",
+ "serial": 1798460625,
  "date": "2026-12-28",
- "file": "builds/GoldfieldArchitect-0.13.0-windows.zip",
- "size": 41331783,
- "sha256": "09f81331ebbfcc9352f84070f0083eb74ddd76f9c1b045e22758712fd79c846c",
- "exe_size": 108699968,
- "exe_sha256": "280ee179d5aa3b6b0e96149e8e8f8430fdfca453b691df386d0db51c8b82c7ef",
+ "file": "builds/GoldfieldArchitect-0.14.0-windows.zip",
+ "size": 41383674,
+ "sha256": "e906fd71c9f823c487be380112dc7604341c5a670c868246687469034616c406",
+ "exe_size": 108759728,
+ "exe_sha256": "08d3020b18d060b63f3faabdac799472c2d3385c460c706177381391f76b7f1d",
  "notes": {
   "en": [
-   "Digging looks like digging: ground breaks loose at the teeth, spills over the edge and pours out of the bucket into the truck",
-   "A truck pulls forward while its load slides out, and the heap grows along. Lumps roll down it",
-   "Belts throw their stones right onto the heap, and there they roll off",
-   "Fresh ground is dark and damp, and dries in a few hours",
-   "Arms, buckets and beds get going slowly and run out, and machines lean on their springs"
+   "Three diesel pumps next to the electric one: on a trailer, as a closed unit and in a container with its own fuel tank. They need no cable",
+   "A pump can end in the river, a pond or a ditch. You draw the ditch, an excavator digs it and the water runs away through it",
+   "You see the water go: out of the pipe, foaming, down the ditch, through a pipe under the road and as a muddy trail into the river",
+   "Trade a pump for a larger one in its panel",
+   "Water in a pit looks like muddy water"
   ],
   "nl": [
-   "Graven ziet eruit als graven: de grond breekt los bij de tanden, valt over de rand en stroomt uit de bak in de truck",
-   "Een truck rijdt vooruit terwijl zijn lading eruit schuift, en de hoop groeit mee. Brokken rollen eraf",
-   "Banden gooien hun stenen precies op de hoop, en daar rollen ze vanaf",
-   "Verse grond is donker en vochtig en droogt in een paar uur",
-   "Armen, bakken en laadbakken komen rustig op gang en lopen uit, en machines hangen in hun vering"
+   "Drie dieselpompen naast de elektrische: op een aanhanger, als gesloten unit en in een container met eigen brandstoftank. Een kabel is niet nodig",
+   "Een pomp kan uitkomen in de rivier, een bekken of een geul. Jij tekent de geul, een graafmachine graaft hem en het water loopt erdoor weg",
+   "Je ziet het water gaan: schuimend uit de pijp, door de geul, via een buis onder de weg en als modderspoor de rivier in",
+   "Ruil een pomp in zijn paneel om voor een grotere",
+   "Water in een put ziet eruit als modderwater"
   ]
  }
 }
