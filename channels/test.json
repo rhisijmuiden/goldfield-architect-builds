@@ -1,29 +1,31 @@
-MEUCIAeIDtjthjuv39iqWN3gbXXPOgkpHhMPo1x0SzThoVHwAiEAmQjEjSx+trCZfqShhYv6mJdj4hthRRx3W6JU6aiSJPc=
+MEYCIQD6sViWYdTNZWK2HvOtYxkQPwBlFX9Mf+8+FqaZ66JKHAIhAOJSLlXljxK7Q3lJyQwvpU3c5MpP0DUByDMyJLmGhsLa
 {
  "game": "goldfield-architect",
  "channel": "test",
- "version": "0.8.0",
- "serial": 1798324202,
- "date": "2026-12-26",
- "file": "builds/GoldfieldArchitect-0.8.0-windows.zip",
- "size": 41242565,
- "sha256": "7d027db07aafcaaad84c163459011f3566ae362130d3284460cec157e9c93329",
- "exe_size": 108589656,
- "exe_sha256": "96559c9cafcc991df42d75ad97488d6979f268995d935d91b45b9c51a8aa084b",
+ "version": "0.9.0",
+ "serial": 1798440270,
+ "date": "2026-12-28",
+ "file": "builds/GoldfieldArchitect-0.9.0-windows.zip",
+ "size": 41257310,
+ "sha256": "fa027d03b3727e56546a24a72b9009bc0c7b3af795eb7a6f267b004b0dada0f2",
+ "exe_size": 108604776,
+ "exe_sha256": "14b2fc40959474a248a86885430c0fafe1b1661b26806e7420e0fca7de067975",
  "notes": {
   "en": [
-   "Draw a cut, dump site, stockpile, pond or solar field in any shape, corner by corner",
-   "Turn wash plants and buildings to any angle: hold the button and drag, or use Q, E and R",
-   "Rectangles and machine yards can lie at an angle too",
-   "Ramps, crews, water and the gold estimate follow the shape",
-   "Machines no longer turn back halfway up a ramp"
+   "Machines, generators and light towers now burn diesel",
+   "Place a fuel station in three sizes. The supplier keeps it filled, and a larger one pays less per litre",
+   "Fuel trucks bring diesel to whoever runs low. Without one, machines drive to the pump themselves",
+   "Sun and wind save diesel: generators only add what is missing",
+   "Without a station the supplier still helps, for a lot more money",
+   "Existing mines load with full tanks"
   ],
   "nl": [
-   "Teken een cut, dumpplaats, voorraadberg, bekken of zonneveld in elke vorm, hoek voor hoek",
-   "Draai wasplanten en gebouwen in elke stand: knop vasthouden en slepen, of met Q, E en R",
-   "Ook rechthoeken en machineplaatsen kunnen schuin liggen",
-   "Opritten, ploegen, water en de goudschatting volgen de vorm",
-   "Machines keren niet meer halverwege een oprit om"
+   "Machines, generatoren en lichttorens verbruiken nu diesel",
+   "Zet een tankstation neer in drie maten. De leverancier houdt het gevuld, en een groter station betaalt minder per liter",
+   "Tankwagens brengen diesel naar wie bijna leeg is. Zonder tankwagen rijden machines zelf naar de pomp",
+   "Zon en wind besparen diesel: generatoren leveren alleen wat er tekortkomt",
+   "Zonder tankstation helpt de leverancier ook, voor veel meer geld",
+   "Bestaande mijnen laden met volle tanks"
   ]
  }
 }
