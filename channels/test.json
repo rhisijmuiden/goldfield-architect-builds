@@ -1,31 +1,29 @@
-MEQCIAvyJCqhbOOG4XMJuxkvNyvBufcPFLdPUPnWHIl7mo4zAiB99jb/FmwW1A2D3vDVp4Ta43ZJpr7hSbbEIOFzUWANEA==
+MEYCIQCZbpwbGcEALdP9Ttlj1OH40Voulpy7JRao+NJR+UfDVwIhAN12FSp3UGQW1aHUv5QXi0U0bEqf08kc9KsDeomPuZwz
 {
  "game": "goldfield-architect",
  "channel": "test",
- "version": "0.12.0",
- "serial": 1798449294,
+ "version": "0.13.0",
+ "serial": 1798455861,
  "date": "2026-12-28",
- "file": "builds/GoldfieldArchitect-0.12.0-windows.zip",
- "size": 41311935,
- "sha256": "52915996f8da678d2371ba606c8b584e85258d17beeace215a8b8c2372a43e1c",
- "exe_size": 108675096,
- "exe_sha256": "6dfa620bc8a9862f71c27af33d6ee3419acc7f9012b460ae4c800ea49c8052bc",
+ "file": "builds/GoldfieldArchitect-0.13.0-windows.zip",
+ "size": 41331783,
+ "sha256": "09f81331ebbfcc9352f84070f0083eb74ddd76f9c1b045e22758712fd79c846c",
+ "exe_size": 108699968,
+ "exe_sha256": "280ee179d5aa3b6b0e96149e8e8f8430fdfca453b691df386d0db51c8b82c7ef",
  "notes": {
   "en": [
-   "The menu on the left is gone: every overview is in the bar at the top, building stays at the bottom, and the game fills the screen",
-   "Menus and buttons are about 30% smaller. Pick another size under Menu",
-   "Left click draws, right click builds it and lets go",
-   "Roads run in bends through the points you click",
-   "A cable now powers everything it passes. Signs and colours show what lacks power or water, and what to do",
-   "Click a building to see how it is doing and upgrade it on the spot"
+   "Digging looks like digging: ground breaks loose at the teeth, spills over the edge and pours out of the bucket into the truck",
+   "A truck pulls forward while its load slides out, and the heap grows along. Lumps roll down it",
+   "Belts throw their stones right onto the heap, and there they roll off",
+   "Fresh ground is dark and damp, and dries in a few hours",
+   "Arms, buckets and beds get going slowly and run out, and machines lean on their springs"
   ],
   "nl": [
-   "Het menu links is weg: alle overzichten zitten in de balk bovenin, bouwen blijft onderin en het spel vult het scherm",
-   "Menu's en knoppen zijn zo'n 30% kleiner. Een andere maat kies je onder Menu",
-   "Links klikken tekent, rechts klikken legt aan en laat los",
-   "Wegen lopen in bochten door de punten die je klikt",
-   "Een kabel geeft nu stroom aan alles waar hij langs loopt. Borden en kleuren laten zien wat stroom of water mist en wat je moet doen",
-   "Klik een gebouw aan om te zien hoe het ervoor staat en upgrade het ter plekke"
+   "Graven ziet eruit als graven: de grond breekt los bij de tanden, valt over de rand en stroomt uit de bak in de truck",
+   "Een truck rijdt vooruit terwijl zijn lading eruit schuift, en de hoop groeit mee. Brokken rollen eraf",
+   "Banden gooien hun stenen precies op de hoop, en daar rollen ze vanaf",
+   "Verse grond is donker en vochtig en droogt in een paar uur",
+   "Armen, bakken en laadbakken komen rustig op gang en lopen uit, en machines hangen in hun vering"
   ]
  }
 }
