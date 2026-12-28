@@ -1,27 +1,31 @@
-MEUCIQDnvvY+paMeWLYv6a+GQjqKDu0ZMRTsZHpwSKbiwOgAfwIgP8jf+TJXYf8ioiB423mIGgzE44ZNocxwvY8tXBZRh/I=
+MEQCIAvyJCqhbOOG4XMJuxkvNyvBufcPFLdPUPnWHIl7mo4zAiB99jb/FmwW1A2D3vDVp4Ta43ZJpr7hSbbEIOFzUWANEA==
 {
  "game": "goldfield-architect",
  "channel": "test",
- "version": "0.11.0",
- "serial": 1798443686,
+ "version": "0.12.0",
+ "serial": 1798449294,
  "date": "2026-12-28",
- "file": "builds/GoldfieldArchitect-0.11.0-windows.zip",
- "size": 41289754,
- "sha256": "53c530dfebef56139cdc78a3670506cadb3fd627987b16296ea357d4855c296a",
- "exe_size": 108646816,
- "exe_sha256": "c37e2a30eaf23ef4e92600dfba898cc492591c505c7bffba534f0cf1874d6791",
+ "file": "builds/GoldfieldArchitect-0.12.0-windows.zip",
+ "size": 41311935,
+ "sha256": "52915996f8da678d2371ba606c8b584e85258d17beeace215a8b8c2372a43e1c",
+ "exe_size": 108675096,
+ "exe_sha256": "6dfa620bc8a9862f71c27af33d6ee3419acc7f9012b460ae4c800ea49c8052bc",
  "notes": {
   "en": [
-   "Bottlenecks: see what every stage moves, what machines wait for, and what holds up the gold",
-   "The gold price moves. Sell by hand, or by itself from a price you choose",
-   "Gold rooms in three sizes smelt raw gold into bars",
-   "Raw gold now brings 12% less than bars"
+   "The menu on the left is gone: every overview is in the bar at the top, building stays at the bottom, and the game fills the screen",
+   "Menus and buttons are about 30% smaller. Pick another size under Menu",
+   "Left click draws, right click builds it and lets go",
+   "Roads run in bends through the points you click",
+   "A cable now powers everything it passes. Signs and colours show what lacks power or water, and what to do",
+   "Click a building to see how it is doing and upgrade it on the spot"
   ],
   "nl": [
-   "Knelpunten: zie wat elke stap verzet, waar machines op wachten en wat het goud ophoudt",
-   "De goudprijs beweegt. Verkoop zelf, of vanzelf vanaf een prijs die jij kiest",
-   "Smelterijen in drie maten maken staven van ruw goud",
-   "Ruw goud brengt voortaan 12% minder op dan staven"
+   "Het menu links is weg: alle overzichten zitten in de balk bovenin, bouwen blijft onderin en het spel vult het scherm",
+   "Menu's en knoppen zijn zo'n 30% kleiner. Een andere maat kies je onder Menu",
+   "Links klikken tekent, rechts klikken legt aan en laat los",
+   "Wegen lopen in bochten door de punten die je klikt",
+   "Een kabel geeft nu stroom aan alles waar hij langs loopt. Borden en kleuren laten zien wat stroom of water mist en wat je moet doen",
+   "Klik een gebouw aan om te zien hoe het ervoor staat en upgrade het ter plekke"
   ]
  }
 }
