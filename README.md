@@ -2,15 +2,12 @@
 
 A relaxed, ad-free gold mining management game for Windows. This repository only holds finished builds.
 
-**[Test: version 0.18.0](https://github.com/rhisijmuiden/goldfield-architect-builds/raw/main/builds/GoldfieldArchitect-0.18.0-windows.zip)**, 42 MB
+**[Test: version 0.19.0](https://github.com/rhisijmuiden/goldfield-architect-builds/raw/main/builds/GoldfieldArchitect-0.19.0-windows.zip)**, 43 MB
 
-- You see the real thing before you build it, green when it fits and orange when it does not. You can turn it first, so a light mast shines where you want it
-- Bridges, dams, belts, pipes and cables show themselves before the first click
-- A pole powers everything within its circle, so it stands beside a building. Lines go around buildings, also in the mine you already have
-- Point out on the edge of a cut where the ramp comes. A road close by is joined to it
-- Roads couple to dams and bridges, and crossing roads become a proper crossing. Trucks drive over the dam
-- Buildings turn to a road close by and get a drive to it
-- A compass at the bottom right. Click it to face north
+- Sound: engines, tracks, wash plants, belts, pumps, the siren and blasts, louder when you zoom in
+- The river, wind, rain and birds in the trees, and owls and crickets at night
+- Volume for machines, nature and signals in the menu, or everything off
+- Animals around the mine: elk, bear, wolves, fox, hares, ravens, an eagle, geese and salmon. They stay away from the works and run from a blast
 
 1. Unpack the zip and start `GoldfieldArchitect.exe`.
 2. The file is not signed, so Windows may warn about an unknown publisher. Choose *More info*, then *Run anyway*.

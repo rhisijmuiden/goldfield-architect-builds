@@ -1,33 +1,27 @@
-MEQCIGG0QiTCYv+/nHr60r6VGUfUxqZvwEYlu0C+WKFA/73gAiB3mMObiMwQwr/WFmeDpw341T+cmtTeurs6OU2hOQG60w==
+MEUCIQCR+lRQRyBCxC1vJlbe3QlmOqfo0dmwiR5EQZ+lSTwLBAIgM2zdDtihLiHTmY8bDdxMgSaI3kyX8jY5OZ88v+xlqIo=
 {
  "game": "goldfield-architect",
  "channel": "test",
- "version": "0.18.0",
- "serial": 1798474296,
+ "version": "0.19.0",
+ "serial": 1798476784,
  "date": "2026-12-28",
- "file": "builds/GoldfieldArchitect-0.18.0-windows.zip",
- "size": 41600291,
- "sha256": "6315474abcb4796fc26353030b5d28e80c7a879b255cd470b0a265d6fc2471e2",
- "exe_size": 108989600,
- "exe_sha256": "c64b4b6e28127fc4b0fbebcfda5c4b3e8809d9dee8a97b9a7e62238b2106aa6f",
+ "file": "builds/GoldfieldArchitect-0.19.0-windows.zip",
+ "size": 42603473,
+ "sha256": "a84cadca6e806395f0e6ebcb5cdba9cd64627823f0faf52803c0ab7ccededcbf",
+ "exe_size": 110150248,
+ "exe_sha256": "56ba8b6f250c159b1aea36a759ab17b81a03921dc5dc5ce40d7ad83c6481616c",
  "notes": {
   "en": [
-   "You see the real thing before you build it, green when it fits and orange when it does not. You can turn it first, so a light mast shines where you want it",
-   "Bridges, dams, belts, pipes and cables show themselves before the first click",
-   "A pole powers everything within its circle, so it stands beside a building. Lines go around buildings, also in the mine you already have",
-   "Point out on the edge of a cut where the ramp comes. A road close by is joined to it",
-   "Roads couple to dams and bridges, and crossing roads become a proper crossing. Trucks drive over the dam",
-   "Buildings turn to a road close by and get a drive to it",
-   "A compass at the bottom right. Click it to face north"
+   "Sound: engines, tracks, wash plants, belts, pumps, the siren and blasts, louder when you zoom in",
+   "The river, wind, rain and birds in the trees, and owls and crickets at night",
+   "Volume for machines, nature and signals in the menu, or everything off",
+   "Animals around the mine: elk, bear, wolves, fox, hares, ravens, an eagle, geese and salmon. They stay away from the works and run from a blast"
   ],
   "nl": [
-   "Je ziet het echte ding voordat je het bouwt, groen als het past en oranje als het niet past. Je kunt het eerst draaien, dus een lichtmast schijnt waar jij dat wilt",
-   "Bruggen, dammen, banden, leidingen en kabels zijn al te zien voor de eerste klik",
-   "Een paal geeft stroom aan alles binnen zijn cirkel en staat dus naast een gebouw. Lijnen lopen om gebouwen heen, ook in de mijn die je al hebt",
-   "Wijs op de rand van een cut aan waar de oprit komt. Een weg in de buurt wordt eraan gekoppeld",
-   "Wegen koppelen aan dammen en bruggen, en kruisende wegen worden een echt kruispunt. Vrachtwagens rijden over de dam",
-   "Gebouwen draaien naar een weg in de buurt en krijgen er een oprit naartoe",
-   "Een kompas rechtsonder. Klik erop om naar het noorden te kijken"
+   "Geluid: motoren, rupsen, wasplanten, banden, pompen, de sirene en ontploffingen, harder als je inzoomt",
+   "De rivier, wind, regen en vogels in de bomen, en 's nachts uilen en krekels",
+   "Volume voor machines, natuur en signalen in het menu, of alles uit",
+   "Dieren rond de mijn: elanden, een beer, wolven, een vos, hazen, raven, een arend, ganzen en zalm. Ze blijven weg van het werk en vluchten voor een ontploffing"
   ]
  }
 }
