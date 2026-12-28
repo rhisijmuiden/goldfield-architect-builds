@@ -1,29 +1,29 @@
-MEYCIQD4SwE1+FGUUbSOkZPTgc7Nh0GKzO2Gwi5n+vsx21nP+AIhAIBHhj+HargjWNEIBPUTcjy/HKIPEZUMPRBgQoY2y/Vq
+MEYCIQDSO71qcccr7YKvGTnU7PsZhAhSDbPGybUHo4wtbr+zpgIhAPbfyhAFHaL56jqn7Is+nJVARl61mtVRc/XvSIfUEd7b
 {
  "game": "goldfield-architect",
  "channel": "test",
- "version": "0.15.0",
- "serial": 1798462834,
+ "version": "0.16.0",
+ "serial": 1798465756,
  "date": "2026-12-28",
- "file": "builds/GoldfieldArchitect-0.15.0-windows.zip",
- "size": 41431665,
- "sha256": "3abc1ddcc87fe8cdc22edb6a30c7f995aef76d8215ea7e3db9b86b8b1bce2ddf",
- "exe_size": 108812856,
- "exe_sha256": "df6dfe42cffb6c387259fb37e98cff1ed183806fb2fab627962111c9ddc6f171",
+ "file": "builds/GoldfieldArchitect-0.16.0-windows.zip",
+ "size": 41472066,
+ "sha256": "dab8671633e18810bb049363be703e3a9d9b74b0fe9ff1602fac0c42cd1c1432",
+ "exe_size": 108858456,
+ "exe_sha256": "29aea4dfa4667498745cc13dcca70b477a8779b22800e1c03d49bef208876628",
  "notes": {
   "en": [
-   "The gold of the week goes on the scales. Any key skips it. Under Gold you choose every day, every week or never",
-   "Now and then there is a nugget in the sluice, and sometimes a big one",
-   "Timelapse: a picture of your mine every hour of daylight, always from the same place. Play the film under Menu or save it as a video",
-   "You can put the camera of the timelapse where you like",
-   "A dozer no longer waits for a pond that it cannot reach"
+   "Old tailings of earlier miners lie all over the map. Wash them again, no digging needed. Under Test drilling you find where they are",
+   "The jig gets the most out of them, because only fine gold is left",
+   "An auction of used machines, every day at three o'clock. Under Machines you say what you want to pay at most",
+   "Used machines are cheap, but wear faster, drink more and never get as good as new. A mechanic can look at them first",
+   "Machines from the auction look their age"
   ],
   "nl": [
-   "Het goud van de week gaat op de weegschaal. Met een toets sla je dat over. Bij Goud kies je elke dag, elke week of nooit",
-   "Af en toe ligt er een nugget in de goot, en soms een grote",
-   "Timelapse: elk uur daglicht een foto van je mijn, steeds vanaf dezelfde plek. Speel de film af bij Menu of bewaar hem als video",
-   "Je zet de camera van de timelapse neer waar jij wilt",
-   "Een dozer blijft niet meer wachten op een bekken waar hij niet kan komen"
+   "Overal op de kaart liggen oude tailings van eerdere goudzoekers. Was ze opnieuw, zonder te graven. Bij Proefboren zie je waar ze liggen",
+   "De jig haalt er het meeste uit, want er zit alleen nog fijn goud in",
+   "Een veiling van gebruikte machines, elke dag om drie uur. Bij Machines zeg je wat je hoogstens wilt betalen",
+   "Gebruikte machines zijn goedkoop, maar slijten sneller, drinken meer en worden nooit meer als nieuw. Een monteur kan ze eerst bekijken",
+   "Aan machines van de veiling zie je hun leeftijd af"
   ]
  }
 }

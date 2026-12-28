@@ -2,13 +2,13 @@
 
 A relaxed, ad-free gold mining management game for Windows. This repository only holds finished builds.
 
-**[Test: version 0.15.0](https://github.com/rhisijmuiden/goldfield-architect-builds/raw/main/builds/GoldfieldArchitect-0.15.0-windows.zip)**, 41 MB
+**[Test: version 0.16.0](https://github.com/rhisijmuiden/goldfield-architect-builds/raw/main/builds/GoldfieldArchitect-0.16.0-windows.zip)**, 41 MB
 
-- The gold of the week goes on the scales. Any key skips it. Under Gold you choose every day, every week or never
-- Now and then there is a nugget in the sluice, and sometimes a big one
-- Timelapse: a picture of your mine every hour of daylight, always from the same place. Play the film under Menu or save it as a video
-- You can put the camera of the timelapse where you like
-- A dozer no longer waits for a pond that it cannot reach
+- Old tailings of earlier miners lie all over the map. Wash them again, no digging needed. Under Test drilling you find where they are
+- The jig gets the most out of them, because only fine gold is left
+- An auction of used machines, every day at three o'clock. Under Machines you say what you want to pay at most
+- Used machines are cheap, but wear faster, drink more and never get as good as new. A mechanic can look at them first
+- Machines from the auction look their age
 
 1. Unpack the zip and start `GoldfieldArchitect.exe`.
 2. The file is not signed, so Windows may warn about an unknown publisher. Choose *More info*, then *Run anyway*.
