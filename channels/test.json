@@ -1,29 +1,27 @@
-MEUCIQDD+ieyFsLpjc+M4tt/tehf8cP11i6/vJQNXSb3562FywIgPj8PTlvsZHZvIFK2kCallNbjp8n4kUCjpEmeiRq7GiU=
+MEUCIQDnvvY+paMeWLYv6a+GQjqKDu0ZMRTsZHpwSKbiwOgAfwIgP8jf+TJXYf8ioiB423mIGgzE44ZNocxwvY8tXBZRh/I=
 {
  "game": "goldfield-architect",
  "channel": "test",
- "version": "0.10.0",
- "serial": 1798442102,
+ "version": "0.11.0",
+ "serial": 1798443686,
  "date": "2026-12-28",
- "file": "builds/GoldfieldArchitect-0.10.0-windows.zip",
- "size": 41263517,
- "sha256": "a78992b19695d998e76b97c2bdf19ae9a14566029a2568d5cfcb8bf318dad3ca",
- "exe_size": 108611624,
- "exe_sha256": "a90e92d0a9db4daad6f568d6e9466cb6e89389b7df0904d396e5efac77ec372f",
+ "file": "builds/GoldfieldArchitect-0.11.0-windows.zip",
+ "size": 41289754,
+ "sha256": "53c530dfebef56139cdc78a3670506cadb3fd627987b16296ea357d4855c296a",
+ "exe_size": 108646816,
+ "exe_sha256": "c37e2a30eaf23ef4e92600dfba898cc492591c505c7bffba534f0cf1874d6791",
  "notes": {
   "en": [
-   "Repairs of your own machines take crates of parts from the shelves of a workshop",
-   "Set how much a workshop keeps in stock. New parts take 8 hours, a rush order is quicker and costs more",
-   "Service trucks repair machines where they stand, up to 90%",
-   "A machine that cannot reach the nearest fuel station tries another one",
-   "A machine without a way to the workshop no longer keeps its bay taken"
+   "Bottlenecks: see what every stage moves, what machines wait for, and what holds up the gold",
+   "The gold price moves. Sell by hand, or by itself from a price you choose",
+   "Gold rooms in three sizes smelt raw gold into bars",
+   "Raw gold now brings 12% less than bars"
   ],
   "nl": [
-   "Reparaties van je eigen machines kosten kratten onderdelen uit de werkplaats",
-   "Stel in hoeveel een werkplaats op voorraad houdt. Nieuwe onderdelen duren 8 uur, een spoedorder is sneller en duurder",
-   "Servicewagens repareren machines op hun werkplek, tot 90%",
-   "Een machine die het dichtstbijzijnde tankstation niet kan bereiken, probeert een ander",
-   "Een machine zonder weg naar de werkplaats houdt geen plek meer bezet"
+   "Knelpunten: zie wat elke stap verzet, waar machines op wachten en wat het goud ophoudt",
+   "De goudprijs beweegt. Verkoop zelf, of vanzelf vanaf een prijs die jij kiest",
+   "Smelterijen in drie maten maken staven van ruw goud",
+   "Ruw goud brengt voortaan 12% minder op dan staven"
   ]
  }
 }
