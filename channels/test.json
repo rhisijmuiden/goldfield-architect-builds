@@ -1,29 +1,29 @@
-MEYCIQDSO71qcccr7YKvGTnU7PsZhAhSDbPGybUHo4wtbr+zpgIhAPbfyhAFHaL56jqn7Is+nJVARl61mtVRc/XvSIfUEd7b
+MEUCIErJ8pBXKA2Gb4C7Txn1xnZSNw76RFHf5cnD/OJsIRIiAiEA43ddy2YF7G8Lva5nodWMdyPFXrg7HHIwIIWx+d+mTpM=
 {
  "game": "goldfield-architect",
  "channel": "test",
- "version": "0.16.0",
- "serial": 1798465756,
+ "version": "0.17.0",
+ "serial": 1798469682,
  "date": "2026-12-28",
- "file": "builds/GoldfieldArchitect-0.16.0-windows.zip",
- "size": 41472066,
- "sha256": "dab8671633e18810bb049363be703e3a9d9b74b0fe9ff1602fac0c42cd1c1432",
- "exe_size": 108858456,
- "exe_sha256": "29aea4dfa4667498745cc13dcca70b477a8779b22800e1c03d49bef208876628",
+ "file": "builds/GoldfieldArchitect-0.17.0-windows.zip",
+ "size": 41550157,
+ "sha256": "d9fcf70606c7dd91dcafc829fac2cc9b8d7465862bf3c96c7035221df474fb24",
+ "exe_size": 108937096,
+ "exe_sha256": "cd5552198c9c794c8bd75fed004b1047081970bca6bd67e7722807bd687519ac",
  "notes": {
   "en": [
-   "Old tailings of earlier miners lie all over the map. Wash them again, no digging needed. Under Test drilling you find where they are",
-   "The jig gets the most out of them, because only fine gold is left",
-   "An auction of used machines, every day at three o'clock. Under Machines you say what you want to pay at most",
-   "Used machines are cheap, but wear faster, drink more and never get as good as new. A mechanic can look at them first",
-   "Machines from the auction look their age"
+   "Ledges of hard rock in the ground. Boulders in the grass give them away, and no bucket gets through",
+   "Drill and blast: with your own drill rig, or with a hired crew. The siren goes, everybody leaves the pit, and then it flies",
+   "Mammoth bones in your cut. Call the museum, or sell the pieces and dig on",
+   "Tunnels of old miners and abandoned cabins in the forest. Now and then there is something in them",
+   "A whole skull or skeleton earns you a place in front of the office"
   ],
   "nl": [
-   "Overal op de kaart liggen oude tailings van eerdere goudzoekers. Was ze opnieuw, zonder te graven. Bij Proefboren zie je waar ze liggen",
-   "De jig haalt er het meeste uit, want er zit alleen nog fijn goud in",
-   "Een veiling van gebruikte machines, elke dag om drie uur. Bij Machines zeg je wat je hoogstens wilt betalen",
-   "Gebruikte machines zijn goedkoop, maar slijten sneller, drinken meer en worden nooit meer als nieuw. Een monteur kan ze eerst bekijken",
-   "Aan machines van de veiling zie je hun leeftijd af"
+   "Banken van harde rots in de grond. Keien in het gras verraden ze, en geen bak komt erdoor",
+   "Boren en opblazen: met je eigen boorwagen of met een ingehuurde springploeg. De sirene gaat, iedereen verlaat de put, en dan vliegt het",
+   "Mammoetbotten in je cut. Bel het museum, of verkoop de losse stukken en graaf door",
+   "Tunnels van oude mijnwerkers en verlaten hutten in het bos. Soms ligt er nog iets in",
+   "Een hele schedel of een heel skelet levert je een pronkstuk voor het kantoor op"
   ]
  }
 }
