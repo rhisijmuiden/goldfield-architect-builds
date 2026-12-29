@@ -1,27 +1,27 @@
-MEUCIBkghGGrYR4XAYWLSpnL5CIamaoY3EOh04B9r7rLQdmIAiEAoQfJe3FKYt3cfBYTdgkHXcB3+tqk01vRWrM0c5FlM6M=
+MEUCIQCODkEp8IH8UtJPeFtbmzYSULUkKSUu18B8563L0o7ZlAIgLOzyKohcBDBD6mC99sffVJbRhXcdlUwoGfq/jKxZqgk=
 {
  "game": "goldfield-architect",
  "channel": "test",
- "version": "0.31.0",
- "serial": 1798561162,
+ "version": "0.32.0",
+ "serial": 1798572432,
  "date": "2026-12-29",
- "file": "builds/GoldfieldArchitect-0.31.0-windows.zip",
- "size": 42971665,
- "sha256": "2f3b6f2ac947dbe76a4ae762df8b1aff18880d7ec1db31bfcb514b3f90cf7bb1",
- "exe_size": 110556616,
- "exe_sha256": "621a21b973af334bc33b9f5290412956a084456f4b84a74e6d01e7db82b6a7fd",
+ "file": "builds/GoldfieldArchitect-0.32.0-windows.zip",
+ "size": 42984127,
+ "sha256": "074984df4e38aa525c1a78cb0ed6de892ac8ef56f2c337f50b6a6e19c88ea131",
+ "exe_size": 110569432,
+ "exe_sha256": "a72dfe7aa64ab3b6652889820a835e35314a74a2d148768ca2555ed85cc97b42",
  "notes": {
   "en": [
-   "Trucks wait in a neat row at the way into a cut, each in its own place, and no longer drive circles around each other.",
-   "The first in the row backs up to the excavator, gets its load and drives out forward. Only then the next one comes. In a large pit the next one already waits at the bottom.",
-   "One truck at a time on the ramp, so an excavator waits a little longer between two trucks than before.",
-   "Loaders without paydirt and machines that make way for a blast get their own place too. Off the road everyone steers around power poles and light masts."
+   "Ramps can have two lanes: one to drive in and one to drive out. New cuts get them when there is room, and you choose in the panel of the cut.",
+   "Empty trucks stand behind each other on the lane in, close to the excavator, while loaded ones drive out beside them. That wins back most of the time that the neat row cost.",
+   "Widening a cut that is already deep: the crew fills up the second lane with its own soil and with gravel at €14 per m³. The wider ramp covers more paydirt.",
+   "Boards and marker posts show which lane is which. Trucks that are too wide for one lane still take turns."
   ],
   "nl": [
-   "Vrachtwagens wachten in een nette rij bij de entree van een cut, elk op een eigen plek, en rijden geen rondjes meer om elkaar heen.",
-   "De voorste rijdt achteruit naar de graafmachine, wordt geladen en rijdt vooruit weg. Dan pas komt de volgende. In een grote cut wacht de volgende alvast onderin.",
-   "Er is één vrachtwagen tegelijk op de oprit, dus een graafmachine wacht tussen twee vrachtwagens iets langer dan voorheen.",
-   "Ook shovels zonder goudgrond en machines die ruimte maken voor een springlading krijgen een eigen plek. Naast de weg stuurt iedereen om stroommasten en lichtmasten heen."
+   "Opritten kunnen twee rijbanen hebben: één naar binnen en één naar buiten. Nieuwe cuts krijgen ze als er ruimte is, en je kiest het in het paneel van de cut.",
+   "Lege vrachtwagens staan achter elkaar op de baan naar binnen, vlak bij de graafmachine, terwijl volle ernaast naar buiten rijden. Dat wint de meeste tijd terug die de nette rij kostte.",
+   "Een cut verbreden die al diep is: de ploeg vult de tweede baan aan met eigen grond en met grind van €14 per m³. Onder de bredere oprit blijft meer goudgrond liggen.",
+   "Borden en paaltjes laten zien welke baan welke is. Vrachtwagens die te breed zijn voor één baan rijden om de beurt."
   ]
  }
 }
