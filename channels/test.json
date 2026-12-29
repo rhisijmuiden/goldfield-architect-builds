@@ -1,27 +1,27 @@
-MEUCIQDJkBwun9V7CC2gQo6GI1RGBkLaJm0RchPbJjHJmOHtUwIgXoZ9Po8Dc6U/f1og0qTUC3WhJXXahhWvC0cjDLIfUWQ=
+MEYCIQD+Ao2lk/WW0WU0rZppE2qsj1LAdrfwiYq53x5/RWkVUgIhAKSTOt0NxZ8E3iRCjzbD0llUkWDiq+c8u2bUY5VM2L7L
 {
  "game": "goldfield-architect",
  "channel": "test",
- "version": "0.33.0",
- "serial": 1798575958,
+ "version": "0.34.0",
+ "serial": 1798578194,
  "date": "2026-12-29",
- "file": "builds/GoldfieldArchitect-0.33.0-windows.zip",
- "size": 42999581,
- "sha256": "3f651c5f03beec1eeb0eb259f1da3d901498cadff1766bf168046c1c3b2b1245",
- "exe_size": 110586056,
- "exe_sha256": "61f93e1b3010636a5ef11e617f193e21df59621bf93ea9c24dfe691278e8d59a",
+ "file": "builds/GoldfieldArchitect-0.34.0-windows.zip",
+ "size": 43016109,
+ "sha256": "6b4760e43275d5562d47fd3c938b23f0458db85970358d5b6459f397d2048a85",
+ "exe_size": 110604008,
+ "exe_sha256": "9a5d2fd1eb60b0c0baddeba9922cb85297f4e8afa7d394e9bfbc469e5031020c",
  "notes": {
   "en": [
-   "Bulldozer with a ripper, in medium, large and giant. It breaks low ledges of hard rock without drilling or explosives: up to 1.0, 1.7 or 2.5 m high. Higher rock still has to be blasted.",
-   "In winter it tears open the frozen ground, so stripping loses no time and the excavators keep their pace.",
-   "It strips topsoil like any bulldozer, so it can take the place of one in a cut.",
-   "The panel of a cut with hard rock says how many holes each size of ripper could take."
+   "Snow plough with a gritter, in small, medium and large. It clears the roads by itself when it snows and throws the snow aside.",
+   "It spreads grit behind it. Gritted roads are not slippery and stay free of light snow for about 16 hours. Grit costs money for every load.",
+   "It keeps working in the dark. A grader only helps along when there is a lot of snow.",
+   "Fixed: loaders with a full bucket drove backwards straight at the hopper, through water and past the roads. They turn around now and follow the roads and bridges."
   ],
   "nl": [
-   "Bulldozer met ripper, in middelgroot, groot en reusachtig. Hij breekt lage richels hard gesteente zonder boren of springstof: tot 1,0, 1,7 of 2,5 m hoog. Hoger gesteente moet nog steeds opgeblazen worden.",
-   "In de winter scheurt hij de bevroren grond open, zodat het afschuiven geen tijd verliest en de graafmachines op tempo blijven.",
-   "Hij schuift teelaarde weg als elke bulldozer en kan er dus een vervangen in een cut.",
-   "Het paneel van een cut met hard gesteente zegt hoeveel gaten elke maat ripper aankan."
+   "Sneeuwschuiver met strooiwagen, in klein, middelgroot en groot. Hij ruimt de wegen vanzelf als het sneeuwt en gooit de sneeuw opzij.",
+   "Achterop strooit hij. Gestrooide wegen zijn niet glad en blijven zo'n 16 uur vrij van lichte sneeuw. Strooigoed kost geld per lading.",
+   "Hij werkt in het donker door. Een grader helpt alleen mee als er veel sneeuw ligt.",
+   "Verholpen: loaders met een volle bak reden achteruit recht op de trechter af, door water en langs de wegen heen. Ze keren nu en volgen wegen en bruggen."
   ]
  }
 }
