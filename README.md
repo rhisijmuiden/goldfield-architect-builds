@@ -2,12 +2,12 @@
 
 A relaxed, ad-free gold mining management game for Windows. This repository only holds finished builds.
 
-**[Test: version 0.30.0](https://github.com/rhisijmuiden/goldfield-architect-builds/raw/main/builds/GoldfieldArchitect-0.30.0-windows.zip)**, 43 MB
+**[Test: version 0.31.0](https://github.com/rhisijmuiden/goldfield-architect-builds/raw/main/builds/GoldfieldArchitect-0.31.0-windows.zip)**, 43 MB
 
-- Photo mode: press P or the camera button above the compass. All screens go and you fly freely over your mine, down to half a metre above the ground.
-- Choose the hour of the day and the weather, only for the picture. Lamps go on by themselves in the dark. Afterwards everything is as it was.
-- Exposure, and a lens with zoom, tilt and blur: click something to make it sharp. Six looks, from natural to gold rush, five frames and pictures up to 4K.
-- The mine stands still meanwhile, or lets the work go on if you like. Photos go to your own pictures folder.
+- Trucks wait in a neat row at the way into a cut, each in its own place, and no longer drive circles around each other.
+- The first in the row backs up to the excavator, gets its load and drives out forward. Only then the next one comes. In a large pit the next one already waits at the bottom.
+- One truck at a time on the ramp, so an excavator waits a little longer between two trucks than before.
+- Loaders without paydirt and machines that make way for a blast get their own place too. Off the road everyone steers around power poles and light masts.
 
 1. Unpack the zip and start `GoldfieldArchitect.exe`.
 2. The file is not signed, so Windows may warn about an unknown publisher. Choose *More info*, then *Run anyway*.

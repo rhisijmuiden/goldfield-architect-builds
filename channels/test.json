@@ -1,27 +1,27 @@
-MEQCIFzljFFtMySeDieuf/9ezHJmY06C9EjDJY6qNwEkJl/OAiAzGES64v3aSY91QaQe3asUYLVsdsCK0KcKN1UlP/+pww==
+MEUCIBkghGGrYR4XAYWLSpnL5CIamaoY3EOh04B9r7rLQdmIAiEAoQfJe3FKYt3cfBYTdgkHXcB3+tqk01vRWrM0c5FlM6M=
 {
  "game": "goldfield-architect",
  "channel": "test",
- "version": "0.30.0",
- "serial": 1798543521,
+ "version": "0.31.0",
+ "serial": 1798561162,
  "date": "2026-12-29",
- "file": "builds/GoldfieldArchitect-0.30.0-windows.zip",
- "size": 42950502,
- "sha256": "566d9ff3754c1f9bf2ce21603f614c0451abb64bb3329f6e4bd304dab404c7d2",
- "exe_size": 110534816,
- "exe_sha256": "dd5db74c403cd26806990e1bbb06605f4a7110418a531cfd577d48572138e899",
+ "file": "builds/GoldfieldArchitect-0.31.0-windows.zip",
+ "size": 42971665,
+ "sha256": "2f3b6f2ac947dbe76a4ae762df8b1aff18880d7ec1db31bfcb514b3f90cf7bb1",
+ "exe_size": 110556616,
+ "exe_sha256": "621a21b973af334bc33b9f5290412956a084456f4b84a74e6d01e7db82b6a7fd",
  "notes": {
   "en": [
-   "Photo mode: press P or the camera button above the compass. All screens go and you fly freely over your mine, down to half a metre above the ground.",
-   "Choose the hour of the day and the weather, only for the picture. Lamps go on by themselves in the dark. Afterwards everything is as it was.",
-   "Exposure, and a lens with zoom, tilt and blur: click something to make it sharp. Six looks, from natural to gold rush, five frames and pictures up to 4K.",
-   "The mine stands still meanwhile, or lets the work go on if you like. Photos go to your own pictures folder."
+   "Trucks wait in a neat row at the way into a cut, each in its own place, and no longer drive circles around each other.",
+   "The first in the row backs up to the excavator, gets its load and drives out forward. Only then the next one comes. In a large pit the next one already waits at the bottom.",
+   "One truck at a time on the ramp, so an excavator waits a little longer between two trucks than before.",
+   "Loaders without paydirt and machines that make way for a blast get their own place too. Off the road everyone steers around power poles and light masts."
   ],
   "nl": [
-   "Fotomodus: druk op P of op de cameraknop boven het kompas. Alle schermen verdwijnen en je vliegt vrij over je mijn, tot een halve meter boven de grond.",
-   "Kies het uur van de dag en het weer, alleen voor de foto. Lampen gaan in het donker vanzelf aan. Daarna is alles weer zoals het was.",
-   "Belichting, en een lens met zoom, kantelen en onscherpte: klik ergens op om het scherp te krijgen. Zes sferen, van natuurlijk tot goudkoorts, vijf kaders en foto's tot 4K.",
-   "De mijn staat intussen stil, of werkt door als je dat liever hebt. Foto's komen in je eigen map met afbeeldingen."
+   "Vrachtwagens wachten in een nette rij bij de entree van een cut, elk op een eigen plek, en rijden geen rondjes meer om elkaar heen.",
+   "De voorste rijdt achteruit naar de graafmachine, wordt geladen en rijdt vooruit weg. Dan pas komt de volgende. In een grote cut wacht de volgende alvast onderin.",
+   "Er is één vrachtwagen tegelijk op de oprit, dus een graafmachine wacht tussen twee vrachtwagens iets langer dan voorheen.",
+   "Ook shovels zonder goudgrond en machines die ruimte maken voor een springlading krijgen een eigen plek. Naast de weg stuurt iedereen om stroommasten en lichtmasten heen."
   ]
  }
 }
