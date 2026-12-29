@@ -1,33 +1,31 @@
-MEUCIHuSS7+17CbaozYKH38Y9ZwKKxqDp/jyJZp/byMaeHmnAiEAtvwXfyqyGRPrjK00KtiHKap3BY/IjcQc+LMqmGq87p0=
+MEUCIQDxkwk6s3byv/1biDu6TTI40QfRKkDDUqGfABrgFFEqBQIgT165vJ3pjemK8AOUJjMb0ao0HX/JnXq6uIDr0ttfl6Y=
 {
  "game": "goldfield-architect",
  "channel": "test",
- "version": "0.24.0",
- "serial": 1798520863,
+ "version": "0.25.0",
+ "serial": 1798524065,
  "date": "2026-12-29",
- "file": "builds/GoldfieldArchitect-0.24.0-windows.zip",
- "size": 42738644,
- "sha256": "55b45b9b4eaac65bec4ea4a3c72f3b7b26e449ee2ade4053a9b68aaa16211620",
- "exe_size": 110307232,
- "exe_sha256": "a3242b6a640e2614696005cd99a396a0d0ceca6d798bd7fdafdda69ee271daa2",
+ "file": "builds/GoldfieldArchitect-0.25.0-windows.zip",
+ "size": 42769966,
+ "sha256": "6335df2cd747f5b73327e7334b901637f1a470a85e717e83d715618c84451b7e",
+ "exe_size": 110341064,
+ "exe_sha256": "a15847742e27b2f8833d5c6b4f5ab9ce1ea3cc4a8d03252e83748959f4376ea4",
  "notes": {
   "en": [
-   "New: seasons. After summer comes autumn, and then winter with snow, frost and ice, short days and low sun. A mine that you have already starts late in spring.",
-   "The new Season button in the top bar shows the temperature, when the first hard frost comes and what still needs heating before that.",
-   "Pipes and wash plants without heating freeze and stand still. Heat them one by one or all at once. Heating takes extra power.",
-   "Frozen ground digs slowly, small machines most of all. Below the frost it goes on as usual, and there is no mud in winter.",
-   "Snow slows driving. A grader without work now clears the roads.",
-   "The weather changes by itself, or you keep it dry or wet. Seasons last 2, 4 or 10 days, or you turn them off. In creative mode you can go to any season at once.",
-   "Fixed: before a blast, machines sometimes blocked each other on the ramp and stood too close. They now drive on until everybody is out."
+   "Spring: the snow melts. Meltwater runs over the edge into your cuts, and you see it run. Pumps get rid of it.",
+   "High water: after winter the river rises, turns brown, carries ice floes and covers the low ground along it. The more snow, the higher.",
+   "New: dikes, in the River group. You see where the water will come while you draw. A dozer throws them up from real ground.",
+   "Roads go over a dike with an easy slope, ditches go through it with a pipe.",
+   "Season tells when the river rises, how far, and which of your parts get wet. There is a map layer for it as well.",
+   "Bridges need more culverts in spring: with five all of the water fits through."
   ],
   "nl": [
-   "Nieuw: seizoenen. Na de zomer komt de herfst, en dan de winter met sneeuw, vorst en ijs, korte dagen en een lage zon. Een mijn die je al hebt begint laat in de lente.",
-   "De nieuwe knop Seizoen in de bovenbalk toont de temperatuur, wanneer de eerste strenge vorst komt en wat voor die tijd nog verwarming nodig heeft.",
-   "Leidingen en wasplanten zonder verwarming bevriezen en staan stil. Verwarm ze los of allemaal tegelijk. Verwarming kost extra stroom.",
-   "Bevroren grond graaft traag, vooral met kleine machines. Onder de vorst gaat het gewoon door, en modder is er in de winter niet.",
-   "Sneeuw maakt rijden langzamer. Een grader zonder werk maakt nu de wegen schoon.",
-   "Het weer wisselt vanzelf, of je houdt het droog of nat. Een seizoen duurt 2, 4 of 10 dagen, of je zet ze uit. In creatief ga je direct naar elk seizoen.",
-   "Hersteld: voor het springen blokkeerden machines elkaar soms op de oprit en stonden ze te dichtbij. Ze rijden nu door tot iedereen eruit is."
+   "Voorjaar: de sneeuw smelt. Smeltwater loopt over de rand je cuts in, en dat zie je lopen. Pompen werken het weg.",
+   "Hoogwater: na de winter stijgt de rivier, wordt bruin, voert ijsschotsen mee en zet het lage land erlangs blank. Hoe meer sneeuw, hoe hoger.",
+   "Nieuw: dijken, in de groep Rivier. Tijdens het tekenen zie je waar het water komt. Een dozer werpt ze op van echte grond.",
+   "Wegen gaan met een flauwe helling over een dijk, geulen gaan er met een buis doorheen.",
+   "Seizoen vertelt wanneer de rivier stijgt, hoeveel, en welke onderdelen van je mijn nat worden. Er is ook een kaartlaag voor.",
+   "Bruggen hebben in het voorjaar meer duikers nodig: met vijf past al het water erdoor."
   ]
  }
 }
