@@ -1,31 +1,27 @@
-MEQCIB14VR2RLj6pUpuSgZ0h+CO9cQKlCS/m5yR/SEXy+PEBAiBdqbRQaHgIv3plB763gijrz35maIpaxHGm084Oouf9xA==
+MEYCIQCZI5mFtkAqZnwRcZoeg2USi2aIKR/zrvuCHDZf4nHJ1AIhAL5sNH1ms0T+axKdQtbeEIVJIXbmfM/+NN5pkXs8C48k
 {
  "game": "goldfield-architect",
  "channel": "test",
- "version": "0.28.0",
- "serial": 1798536980,
+ "version": "0.29.0",
+ "serial": 1798540393,
  "date": "2026-12-29",
- "file": "builds/GoldfieldArchitect-0.28.0-windows.zip",
- "size": 42872261,
- "sha256": "c7eff1d7daf26ed3a1212f2e79d1b321df2242bb78471873eb03cd75945c00ed",
- "exe_size": 110450552,
- "exe_sha256": "e5e7d2235b6c9cdf85614ca4a0717afdf42ef32394078940904f25af06056177",
+ "file": "builds/GoldfieldArchitect-0.29.0-windows.zip",
+ "size": 42926276,
+ "sha256": "3913536655d67fa9c2aed99b982ad6c24d9abc45b998319c9fb925e473442d3b",
+ "exe_size": 110509160,
+ "exe_sha256": "80183665cefdaaee47d4adebd4390f5440b9bdd89c80cad590ae7d192a36998e",
  "notes": {
   "en": [
-   "Run several mines at once. Buy a plot more than 1.2 km from your gate and a new location opens there, with its own gate and its own machines.",
-   "New machines go to the location you are looking at. Every machine stays at its own mine: work, diesel and workshop are all found there.",
-   "Send a free machine to another mine. It drives out by the gate and arrives a little later, for a fee.",
-   "Hire a foreman for each location: he divides free machines over the cuts, puts empty cuts back and rents what is short, within your budget.",
-   "New overview in the bar: Locations. The map shows a flag at every mine, and the bottleneck is now worked out for each mine.",
-   "Every extra location lets you have 20 more machines, up to 100."
+   "Floating dredge in three sizes, under Wash plants: draw a strip over the river or the low land along it and it digs and washes on its own.",
+   "It floats in its own pond, swings from side to side with its bucket chain, washes on board, heaps the stones up behind it and turns round for the next lane.",
+   "It needs no plant, trucks, water or power, only diesel. It works day and night, has its own crew and stops for thick ice unless you give it steam.",
+   "Rocks along the river go when somebody digs or fills there, and gravel banks no longer turn into grass near your own ground."
   ],
   "nl": [
-   "Heb meerdere mijnen tegelijk. Koop een kavel op meer dan 1,2 km van je poort en daar komt een nieuwe locatie, met een eigen poort en eigen machines.",
-   "Nieuwe machines gaan naar de locatie waar je kijkt. Elke machine blijft bij zijn eigen mijn: werk, diesel en werkplaats zoekt hij daar.",
-   "Stuur een vrije machine naar een andere mijn. Hij rijdt door de poort weg en komt iets later aan, tegen betaling.",
-   "Neem per locatie een voorman: hij verdeelt vrije machines over de cuts, herstelt lege cuts en huurt wat ontbreekt, binnen jouw budget.",
-   "Nieuw overzicht in de balk: Locaties. De kaart toont een vlag bij elke mijn, en het knelpunt wordt nu per mijn berekend.",
-   "Elke extra locatie geeft ruimte voor 20 machines meer, tot 100."
+   "Drijvende baggermolen in drie maten, onder Wasplanten: teken een strook over de rivier of het lage land erlangs en hij graaft en wast zelf.",
+   "Hij drijft in zijn eigen vijver, zwaait met zijn emmerketting heen en weer, wast aan boord, legt de stenen achter zich neer en keert voor de volgende baan.",
+   "Hij heeft geen wasplant, trucks, water of stroom nodig, alleen diesel. Hij werkt dag en nacht, heeft eigen volk en stopt bij dik ijs, tenzij je stoom geeft.",
+   "Rotsblokken langs de rivier verdwijnen waar gegraven of gestort wordt, en grindoevers veranderen bij je eigen grond niet meer in gras."
   ]
  }
 }
