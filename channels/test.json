@@ -1,9 +1,9 @@
-MEYCIQC7fb4MlDMIRzt6G/5m8lZWWYMY2rh2IRN7qrxMZXr+RwIhAI9oc2mRZi4tR2aQ+qFrfsMNskSkvsuAZpdnJQtLToHu
+MEUCIFXKUdJHI2trGBCS9dHwIcHARbprizMGN2DO7J0w60NAAiEAqc8+Y9snuB0uSS9JSqYTYLZ+JCPwbxmCSi+ZwoQH0o4=
 {
  "game": "goldfield-architect",
  "channel": "test",
  "version": "0.26.0",
- "serial": 1798528973,
+ "serial": 1798529018,
  "date": "2026-12-29",
  "file": "builds/GoldfieldArchitect-0.26.0-windows.zip",
  "size": 42806050,
@@ -15,7 +15,7 @@ MEYCIQC7fb4MlDMIRzt6G/5m8lZWWYMY2rh2IRN7qrxMZXr+RwIhAI9oc2mRZi4tR2aQ+qFrfsMNskSk
    "Putting the land back: click an exhausted cut and close it. Trucks bring the ground back from your dumps, dozers fill the hole.",
    "Then the topsoil comes back, a hired tank truck sows, and grass and young trees grow. In the end nothing shows there was a mine.",
    "Opening a cut now takes a bond of 12 euros a square metre. You get it back in parts while the land is put back.",
-   "Short of ground, or tired of trucks? Make it a lake, with green banks. That pays most of the bond too.",
+   "Short of ground, or tired of trucks? Make it a lake, with green banks. That pays part of the bond; the fuller the hole, the more.",
    "The cut says what it is doing and what it is waiting for: ground, a dozer, trucks or dry land.",
    "Older mines keep going: their cuts get the bond as a present."
   ],
@@ -23,7 +23,7 @@ MEYCIQC7fb4MlDMIRzt6G/5m8lZWWYMY2rh2IRN7qrxMZXr+RwIhAI9oc2mRZi4tR2aQ+qFrfsMNskSk
    "Land herstellen: klik op een uitgeputte cut en sluit hem. Trucks halen de grond terug van je stortplaatsen, dozers vullen het gat.",
    "Daarna komt de teelaarde terug, zaait een gehuurde tankwagen in, en groeien er gras en jonge bomen. Op het eind zie je niet meer dat er een mijn was.",
    "Een cut openen kost nu een borg van 12 euro per vierkante meter. Die krijg je in delen terug tijdens het herstel.",
-   "Te weinig grond, of geen zin in trucks? Maak er een meer van, met groene oevers. Ook dan krijg je het grootste deel van de borg terug.",
+   "Te weinig grond, of geen zin in trucks? Maak er een meer van, met groene oevers. Dan krijg je een deel van de borg terug; hoe voller het gat, hoe meer.",
    "De cut zegt waar hij mee bezig is en waar hij op wacht: grond, een dozer, trucks of droog land.",
    "Oudere mijnen lopen door: hun cuts krijgen de borg cadeau."
   ]
