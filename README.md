@@ -2,13 +2,15 @@
 
 A relaxed, ad-free gold mining management game for Windows. This repository only holds finished builds.
 
-**[Test: version 0.23.0](https://github.com/rhisijmuiden/goldfield-architect-builds/raw/main/builds/GoldfieldArchitect-0.23.0-windows.zip)**, 43 MB
+**[Test: version 0.24.0](https://github.com/rhisijmuiden/goldfield-architect-builds/raw/main/builds/GoldfieldArchitect-0.24.0-windows.zip)**, 43 MB
 
-- New: the bucket wheel excavator, in three sizes up to 69 metres long and 7,500 m³ an hour. It swings its wheel along the face and digs without a pause.
-- It drops everything on belts, no trucks. The cut needs one belt to a dump site and one to a stockpile or wash plant; the game says which one is missing.
-- It only fits in a large cut: 40, 64 or 92 metres across, by size. The counter at the cut tells you when it is too small.
-- Far too big for a workshop: mechanics drive out to it, and a fuel truck brings the diesel. Without one the supplier does, at his price.
-- Fixed: at low speed large diggers kept digging the ramp of their cut, with ground that came from nowhere. They now fill holes with ground they dug themselves.
+- New: seasons. After summer comes autumn, and then winter with snow, frost and ice, short days and low sun. A mine that you have already starts late in spring.
+- The new Season button in the top bar shows the temperature, when the first hard frost comes and what still needs heating before that.
+- Pipes and wash plants without heating freeze and stand still. Heat them one by one or all at once. Heating takes extra power.
+- Frozen ground digs slowly, small machines most of all. Below the frost it goes on as usual, and there is no mud in winter.
+- Snow slows driving. A grader without work now clears the roads.
+- The weather changes by itself, or you keep it dry or wet. Seasons last 2, 4 or 10 days, or you turn them off. In creative mode you can go to any season at once.
+- Fixed: before a blast, machines sometimes blocked each other on the ramp and stood too close. They now drive on until everybody is out.
 
 1. Unpack the zip and start `GoldfieldArchitect.exe`.
 2. The file is not signed, so Windows may warn about an unknown publisher. Choose *More info*, then *Run anyway*.
