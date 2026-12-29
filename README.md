@@ -2,12 +2,13 @@
 
 A relaxed, ad-free gold mining management game for Windows. This repository only holds finished builds.
 
-**[Test: version 0.22.0](https://github.com/rhisijmuiden/goldfield-architect-builds/raw/main/builds/GoldfieldArchitect-0.22.0-windows.zip)**, 43 MB
+**[Test: version 0.23.0](https://github.com/rhisijmuiden/goldfield-architect-builds/raw/main/builds/GoldfieldArchitect-0.23.0-windows.zip)**, 43 MB
 
-- New: a lowboy in three sizes, under Machines. It carries dozers, excavators, drill rigs and rollers that have a long way to go
-- It does that by itself: it stops in front of the machine, lets the ramps down, chains it to the deck and puts it down at the edge of the cut
-- The small one carries 45 t, the medium one 90 t and the large one, behind a mining truck, 180 t. Only the giant excavator is too heavy
-- On their own tracks these machines are slower over long ways than before, and they wear faster there
+- New: the bucket wheel excavator, in three sizes up to 69 metres long and 7,500 m³ an hour. It swings its wheel along the face and digs without a pause.
+- It drops everything on belts, no trucks. The cut needs one belt to a dump site and one to a stockpile or wash plant; the game says which one is missing.
+- It only fits in a large cut: 40, 64 or 92 metres across, by size. The counter at the cut tells you when it is too small.
+- Far too big for a workshop: mechanics drive out to it, and a fuel truck brings the diesel. Without one the supplier does, at his price.
+- Fixed: at low speed large diggers kept digging the ramp of their cut, with ground that came from nowhere. They now fill holes with ground they dug themselves.
 
 1. Unpack the zip and start `GoldfieldArchitect.exe`.
 2. The file is not signed, so Windows may warn about an unknown publisher. Choose *More info*, then *Run anyway*.
