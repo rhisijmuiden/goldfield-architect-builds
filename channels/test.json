@@ -1,31 +1,31 @@
-MEUCIFXKUdJHI2trGBCS9dHwIcHARbprizMGN2DO7J0w60NAAiEAqc8+Y9snuB0uSS9JSqYTYLZ+JCPwbxmCSi+ZwoQH0o4=
+MEYCIQDsDXIA/ZXIZkmlqwMPm6GloZ9cNDURXpe0jtwds297jQIhAKjBCJMDWLgsoCFLOGW2iSclayomR9W0UbIMLFkLiKCD
 {
  "game": "goldfield-architect",
  "channel": "test",
- "version": "0.26.0",
- "serial": 1798529018,
+ "version": "0.27.0",
+ "serial": 1798534648,
  "date": "2026-12-29",
- "file": "builds/GoldfieldArchitect-0.26.0-windows.zip",
- "size": 42806050,
- "sha256": "444cf2e6377a5567df959be0da1519197e2684ec07ab184d8be2817f106aedad",
- "exe_size": 110379664,
- "exe_sha256": "d1e6bacbe27bc318a68e4c189ac95a3cff233bbc2ae66bc8fda58d3f24812467",
+ "file": "builds/GoldfieldArchitect-0.27.0-windows.zip",
+ "size": 42846186,
+ "sha256": "4f5e3c5e9bf051c361f63db4bed3cc889c727f5be21126b85c732a723e619c74",
+ "exe_size": 110421576,
+ "exe_sha256": "5651667528569237ba70f9357dccce45d2a72b59761bc29f83eee26e376047ca",
  "notes": {
   "en": [
-   "Putting the land back: click an exhausted cut and close it. Trucks bring the ground back from your dumps, dozers fill the hole.",
-   "Then the topsoil comes back, a hired tank truck sows, and grass and young trees grow. In the end nothing shows there was a mine.",
-   "Opening a cut now takes a bond of 12 euros a square metre. You get it back in parts while the land is put back.",
-   "Short of ground, or tired of trucks? Make it a lake, with green banks. That pays part of the bond; the fuller the hole, the more.",
-   "The cut says what it is doing and what it is waiting for: ground, a dozer, trucks or dry land.",
-   "Older mines keep going: their cuts get the bond as a present."
+   "The map is now 16 by 16 kilometres, one river long: glacier, highlands, your valley, a great forest and the lowlands.",
+   "Each region has its own hills, woods, gold, hard rock and land price. A new mine asks where you want to begin.",
+   "New: a map of the whole world, in the bar at the top or with M. Click a place and you are there.",
+   "Zoom out much further. High peaks are bare rock with snow that never melts.",
+   "Mines you already have stay exactly as they were, with their own trees. The rest of the map simply lies around them.",
+   "A piece of ground, such as a cut or a dump, can be at most 2 km long or wide."
   ],
   "nl": [
-   "Land herstellen: klik op een uitgeputte cut en sluit hem. Trucks halen de grond terug van je stortplaatsen, dozers vullen het gat.",
-   "Daarna komt de teelaarde terug, zaait een gehuurde tankwagen in, en groeien er gras en jonge bomen. Op het eind zie je niet meer dat er een mijn was.",
-   "Een cut openen kost nu een borg van 12 euro per vierkante meter. Die krijg je in delen terug tijdens het herstel.",
-   "Te weinig grond, of geen zin in trucks? Maak er een meer van, met groene oevers. Dan krijg je een deel van de borg terug; hoe voller het gat, hoe meer.",
-   "De cut zegt waar hij mee bezig is en waar hij op wacht: grond, een dozer, trucks of droog land.",
-   "Oudere mijnen lopen door: hun cuts krijgen de borg cadeau."
+   "De kaart is nu 16 bij 16 kilometer, een hele rivier lang: gletsjer, hooglanden, jouw vallei, een groot woud en de laaglanden.",
+   "Elke regio heeft eigen heuvels, bos, goud, harde rots en grondprijs. Een nieuwe mijn vraagt waar je wilt beginnen.",
+   "Nieuw: een kaart van de hele wereld, in de balk bovenin of met M. Klik een plek aan en je bent er.",
+   "Je kunt veel verder uitzoomen. Hoge toppen zijn kale rots met sneeuw die nooit smelt.",
+   "Mijnen die je al hebt blijven precies zoals ze waren, met hun eigen bomen. De rest van de kaart ligt er gewoon omheen.",
+   "Een stuk grond, zoals een cut of stortplaats, mag hooguit 2 km lang of breed zijn."
   ]
  }
 }
