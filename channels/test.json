@@ -1,33 +1,31 @@
-MEUCICKPf8rIg8uORfDehfW6Ljdap+Oz1+FB37+lX1aicRnOAiEAoCRDvGLtEN2i5sAS0CQix9Hk6Y08Fm9R/UhoApX2rO4=
+MEYCIQCFfS9xU2LKIwUzJ0nw18f3AEY1kJwq/+2ytdxjRpbt5wIhAKUMAy/vqBu2uKICZfYJhaJ4JNbmu7UYiv66sgNQFgSz
 {
  "game": "goldfield-architect",
  "channel": "test",
- "version": "0.20.0",
- "serial": 1798487339,
- "date": "2026-12-28",
- "file": "builds/GoldfieldArchitect-0.20.0-windows.zip",
- "size": 42638394,
- "sha256": "0af04f6ea8bb15a397d0641b1d9fafe6998bcd0b1a779ccb902ac3cdf496b395",
- "exe_size": 110187360,
- "exe_sha256": "842c62578c33176efaa484bb33d6fafc9f2fb0e106c7c679e238b0718090d971",
+ "version": "0.21.0",
+ "serial": 1798506779,
+ "date": "2026-12-29",
+ "file": "builds/GoldfieldArchitect-0.21.0-windows.zip",
+ "size": 42674053,
+ "sha256": "c0e495e1dfd8cc86210e3dafe9e410f5c14591f474a20e07b560679e9588bb64",
+ "exe_size": 110225544,
+ "exe_sha256": "c77f1df5bfbba4d391c6241d7d89b115723943fa4294e86b70012913bb39bcf0",
  "notes": {
   "en": [
-   "Wash plants have fixed couplings: blue for water in, brown for water out and a switch cabinet for power. Draw a pipe near one and it jumps to it",
-   "Older pipes lead themselves to the couplings",
-   "While you draw, every coupling shows its name and the kW it needs: green is connected, orange still waits",
-   "Every building has a switch cabinet with a lamp: green with power, red without",
-   "Power lines in four sizes, from a thin wire on a slim pole to steel towers. They follow the power that goes through them, at no cost",
-   "No poles on roads any more, also when the road comes later. The wires hang higher where they cross one",
-   "No trees on roads any more, also not on roads that were finished already"
+   "New: a mobile screen with rock crusher in three sizes, under Wash plants. It drives to its place on its own tracks once the ground is level",
+   "It takes the stones out of paydirt, so your wash plant gets less ground with the same gold",
+   "It breaks those stones, or waste from a dump site, into gravel. Click it to choose what the loaders bring",
+   "Trucks take that gravel for your roads, which makes a road up to a third cheaper. What does not fit on the heap is sold",
+   "Loaders feed it, or a belt that ends at its hopper. A belt from its side carries the paydirt on. While you draw a belt you see where both points are",
+   "When it stands still it says why"
   ],
   "nl": [
-   "Wasplanten hebben vaste koppelpunten: blauw voor water in, bruin voor water uit en een schakelkast voor stroom. Trek een leiding in de buurt en hij klikt eraan vast",
-   "Oudere leidingen lopen vanzelf naar de koppelpunten",
-   "Terwijl je tekent staat bij elk koppelpunt de naam en hoeveel kW het nodig heeft: groen is aangesloten, oranje wacht nog",
-   "Elk gebouw heeft een schakelkast met een lamp: groen met stroom, rood zonder",
-   "Stroomleidingen in vier maten, van een dunne draad aan een slanke paal tot stalen masten. Ze volgen het vermogen dat erdoor gaat, zonder kosten",
-   "Geen palen meer op de weg, ook niet als de weg pas later komt. Waar de draden oversteken hangen ze hoger",
-   "Geen bomen meer op de weg, ook niet op wegen die al klaar waren"
+   "Nieuw: een mobiele zeef met steenbreker in drie maten, onder Wasplanten. Hij rijdt op eigen rupsen naar zijn plek zodra de grond vlak is",
+   "Hij haalt de stenen uit goudgrond, zodat je wasplant minder grond krijgt met hetzelfde goud",
+   "Hij breekt die stenen, of restgrond van een stortplaats, tot grind. Klik erop om te kiezen wat de laders brengen",
+   "Wagens halen dat grind voor je wegen, wat een weg tot een derde goedkoper maakt. Wat niet op de hoop past wordt verkocht",
+   "Laders vullen hem, of een band die bij zijn hopper eindigt. Een band vanaf de zijkant voert de goudgrond af. Terwijl je een band trekt zie je waar beide punten zitten",
+   "Als hij stilstaat zegt hij waarom"
   ]
  }
 }
