@@ -1,31 +1,27 @@
-MEYCIQCFfS9xU2LKIwUzJ0nw18f3AEY1kJwq/+2ytdxjRpbt5wIhAKUMAy/vqBu2uKICZfYJhaJ4JNbmu7UYiv66sgNQFgSz
+MEUCIQD8p+DS1Attxp898U9QVQMmPjxBhTTKjk25qBPYm+IZEAIgfU2abv+BMQJ3R/cSMNCM56NXswC94asaTZhZxJuy//s=
 {
  "game": "goldfield-architect",
  "channel": "test",
- "version": "0.21.0",
- "serial": 1798506779,
+ "version": "0.22.0",
+ "serial": 1798510700,
  "date": "2026-12-29",
- "file": "builds/GoldfieldArchitect-0.21.0-windows.zip",
- "size": 42674053,
- "sha256": "c0e495e1dfd8cc86210e3dafe9e410f5c14591f474a20e07b560679e9588bb64",
- "exe_size": 110225544,
- "exe_sha256": "c77f1df5bfbba4d391c6241d7d89b115723943fa4294e86b70012913bb39bcf0",
+ "file": "builds/GoldfieldArchitect-0.22.0-windows.zip",
+ "size": 42691992,
+ "sha256": "2fdabc9a6f27ff2d1bb37ab9692ca4746c5a1826355933f7d86e1512d2ffe22f",
+ "exe_size": 110245800,
+ "exe_sha256": "849c578ac8a76b5effdca043de2025b7bc96c5568457c26a6060764980226b63",
  "notes": {
   "en": [
-   "New: a mobile screen with rock crusher in three sizes, under Wash plants. It drives to its place on its own tracks once the ground is level",
-   "It takes the stones out of paydirt, so your wash plant gets less ground with the same gold",
-   "It breaks those stones, or waste from a dump site, into gravel. Click it to choose what the loaders bring",
-   "Trucks take that gravel for your roads, which makes a road up to a third cheaper. What does not fit on the heap is sold",
-   "Loaders feed it, or a belt that ends at its hopper. A belt from its side carries the paydirt on. While you draw a belt you see where both points are",
-   "When it stands still it says why"
+   "New: a lowboy in three sizes, under Machines. It carries dozers, excavators, drill rigs and rollers that have a long way to go",
+   "It does that by itself: it stops in front of the machine, lets the ramps down, chains it to the deck and puts it down at the edge of the cut",
+   "The small one carries 45 t, the medium one 90 t and the large one, behind a mining truck, 180 t. Only the giant excavator is too heavy",
+   "On their own tracks these machines are slower over long ways than before, and they wear faster there"
   ],
   "nl": [
-   "Nieuw: een mobiele zeef met steenbreker in drie maten, onder Wasplanten. Hij rijdt op eigen rupsen naar zijn plek zodra de grond vlak is",
-   "Hij haalt de stenen uit goudgrond, zodat je wasplant minder grond krijgt met hetzelfde goud",
-   "Hij breekt die stenen, of restgrond van een stortplaats, tot grind. Klik erop om te kiezen wat de laders brengen",
-   "Wagens halen dat grind voor je wegen, wat een weg tot een derde goedkoper maakt. Wat niet op de hoop past wordt verkocht",
-   "Laders vullen hem, of een band die bij zijn hopper eindigt. Een band vanaf de zijkant voert de goudgrond af. Terwijl je een band trekt zie je waar beide punten zitten",
-   "Als hij stilstaat zegt hij waarom"
+   "Nieuw: een dieplader in drie maten, onder Machines. Hij brengt bulldozers, graafmachines, boorwagens en walsen die ver moeten",
+   "Dat gaat vanzelf: hij stopt voor de machine, klapt de rijplaten neer, ketent hem vast en zet hem af aan de rand van de cut",
+   "De kleine draagt 45 ton, de middelste 90 ton en de grote, achter een mijntruck, 180 ton. Alleen de allergrootste graafmachine is te zwaar",
+   "Op eigen rupsen zijn deze machines over lange afstanden trager dan eerst, en slijten ze daar sneller"
   ]
  }
 }
