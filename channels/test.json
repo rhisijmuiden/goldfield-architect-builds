@@ -1,27 +1,27 @@
-MEYCIQD+Ao2lk/WW0WU0rZppE2qsj1LAdrfwiYq53x5/RWkVUgIhAKSTOt0NxZ8E3iRCjzbD0llUkWDiq+c8u2bUY5VM2L7L
+MEYCIQC0WtUBYnYDIGdK0y1g9/5yWeGSvAnBdj2C0DQVU+gDFgIhAPQQ9TvTulfqcujMGKp5CThxkzgn658S1JJp4FbLeL2/
 {
  "game": "goldfield-architect",
  "channel": "test",
- "version": "0.34.0",
- "serial": 1798578194,
+ "version": "0.35.0",
+ "serial": 1798581841,
  "date": "2026-12-29",
- "file": "builds/GoldfieldArchitect-0.34.0-windows.zip",
- "size": 43016109,
- "sha256": "6b4760e43275d5562d47fd3c938b23f0458db85970358d5b6459f397d2048a85",
- "exe_size": 110604008,
- "exe_sha256": "9a5d2fd1eb60b0c0baddeba9922cb85297f4e8afa7d394e9bfbc469e5031020c",
+ "file": "builds/GoldfieldArchitect-0.35.0-windows.zip",
+ "size": 43048793,
+ "sha256": "1eeef7ccd3c62fa012a6e4fbec6f74caebe11bac0046ebf20d1cf311ad8ef2e3",
+ "exe_size": 110638368,
+ "exe_sha256": "06c139b131088e142bb219b3c4a8c739cb15eacdbe23bf4268b4c288e8fdd276",
  "notes": {
   "en": [
-   "Snow plough with a gritter, in small, medium and large. It clears the roads by itself when it snows and throws the snow aside.",
-   "It spreads grit behind it. Gritted roads are not slippery and stay free of light snow for about 16 hours. Grit costs money for every load.",
-   "It keeps working in the dark. A grader only helps along when there is a lot of snow.",
-   "Fixed: loaders with a full bucket drove backwards straight at the hopper, through water and past the roads. They turn around now and follow the roads and bridges."
+   "Loose hopper in three sizes, under Conveyor belts. Place it anywhere, for example beside a stockpile, and draw a belt from its high end to a wash plant, stockpile or dump site.",
+   "Filled by loaders: they only drive between the heap and the hopper and leave the wash plant alone.",
+   "Or filled by dump trucks: they back up to it one by one and tip, and the belt builds the heap further on.",
+   "Runs on its own diesel engine. Only the belt needs a power cable."
   ],
   "nl": [
-   "Sneeuwschuiver met strooiwagen, in klein, middelgroot en groot. Hij ruimt de wegen vanzelf als het sneeuwt en gooit de sneeuw opzij.",
-   "Achterop strooit hij. Gestrooide wegen zijn niet glad en blijven zo'n 16 uur vrij van lichte sneeuw. Strooigoed kost geld per lading.",
-   "Hij werkt in het donker door. Een grader helpt alleen mee als er veel sneeuw ligt.",
-   "Verholpen: loaders met een volle bak reden achteruit recht op de trechter af, door water en langs de wegen heen. Ze keren nu en volgen wegen en bruggen."
+   "Losse hopper in drie maten, onder Transportbanden. Zet hem waar je wilt, bijvoorbeeld naast een voorraadberg, en trek een band vanaf het hoge eind naar een wasplant, voorraadberg of dumpplaats.",
+   "Gevuld door loaders: die rijden alleen nog tussen de berg en de hopper en laten de wasplant met rust.",
+   "Of gevuld door dumptrucks: die rijden er een voor een achteruit naartoe en storten, en de band bouwt verderop de berg.",
+   "Draait op een eigen dieselmotor. Alleen de band heeft een stroomkabel nodig."
   ]
  }
 }
