@@ -1,27 +1,27 @@
-MEYCIQCZI5mFtkAqZnwRcZoeg2USi2aIKR/zrvuCHDZf4nHJ1AIhAL5sNH1ms0T+axKdQtbeEIVJIXbmfM/+NN5pkXs8C48k
+MEQCIFzljFFtMySeDieuf/9ezHJmY06C9EjDJY6qNwEkJl/OAiAzGES64v3aSY91QaQe3asUYLVsdsCK0KcKN1UlP/+pww==
 {
  "game": "goldfield-architect",
  "channel": "test",
- "version": "0.29.0",
- "serial": 1798540393,
+ "version": "0.30.0",
+ "serial": 1798543521,
  "date": "2026-12-29",
- "file": "builds/GoldfieldArchitect-0.29.0-windows.zip",
- "size": 42926276,
- "sha256": "3913536655d67fa9c2aed99b982ad6c24d9abc45b998319c9fb925e473442d3b",
- "exe_size": 110509160,
- "exe_sha256": "80183665cefdaaee47d4adebd4390f5440b9bdd89c80cad590ae7d192a36998e",
+ "file": "builds/GoldfieldArchitect-0.30.0-windows.zip",
+ "size": 42950502,
+ "sha256": "566d9ff3754c1f9bf2ce21603f614c0451abb64bb3329f6e4bd304dab404c7d2",
+ "exe_size": 110534816,
+ "exe_sha256": "dd5db74c403cd26806990e1bbb06605f4a7110418a531cfd577d48572138e899",
  "notes": {
   "en": [
-   "Floating dredge in three sizes, under Wash plants: draw a strip over the river or the low land along it and it digs and washes on its own.",
-   "It floats in its own pond, swings from side to side with its bucket chain, washes on board, heaps the stones up behind it and turns round for the next lane.",
-   "It needs no plant, trucks, water or power, only diesel. It works day and night, has its own crew and stops for thick ice unless you give it steam.",
-   "Rocks along the river go when somebody digs or fills there, and gravel banks no longer turn into grass near your own ground."
+   "Photo mode: press P or the camera button above the compass. All screens go and you fly freely over your mine, down to half a metre above the ground.",
+   "Choose the hour of the day and the weather, only for the picture. Lamps go on by themselves in the dark. Afterwards everything is as it was.",
+   "Exposure, and a lens with zoom, tilt and blur: click something to make it sharp. Six looks, from natural to gold rush, five frames and pictures up to 4K.",
+   "The mine stands still meanwhile, or lets the work go on if you like. Photos go to your own pictures folder."
   ],
   "nl": [
-   "Drijvende baggermolen in drie maten, onder Wasplanten: teken een strook over de rivier of het lage land erlangs en hij graaft en wast zelf.",
-   "Hij drijft in zijn eigen vijver, zwaait met zijn emmerketting heen en weer, wast aan boord, legt de stenen achter zich neer en keert voor de volgende baan.",
-   "Hij heeft geen wasplant, trucks, water of stroom nodig, alleen diesel. Hij werkt dag en nacht, heeft eigen volk en stopt bij dik ijs, tenzij je stoom geeft.",
-   "Rotsblokken langs de rivier verdwijnen waar gegraven of gestort wordt, en grindoevers veranderen bij je eigen grond niet meer in gras."
+   "Fotomodus: druk op P of op de cameraknop boven het kompas. Alle schermen verdwijnen en je vliegt vrij over je mijn, tot een halve meter boven de grond.",
+   "Kies het uur van de dag en het weer, alleen voor de foto. Lampen gaan in het donker vanzelf aan. Daarna is alles weer zoals het was.",
+   "Belichting, en een lens met zoom, kantelen en onscherpte: klik ergens op om het scherp te krijgen. Zes sferen, van natuurlijk tot goudkoorts, vijf kaders en foto's tot 4K.",
+   "De mijn staat intussen stil, of werkt door als je dat liever hebt. Foto's komen in je eigen map met afbeeldingen."
   ]
  }
 }
