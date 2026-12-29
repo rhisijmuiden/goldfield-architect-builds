@@ -2,14 +2,14 @@
 
 A relaxed, ad-free gold mining management game for Windows. This repository only holds finished builds.
 
-**[Test: version 0.27.0](https://github.com/rhisijmuiden/goldfield-architect-builds/raw/main/builds/GoldfieldArchitect-0.27.0-windows.zip)**, 43 MB
+**[Test: version 0.28.0](https://github.com/rhisijmuiden/goldfield-architect-builds/raw/main/builds/GoldfieldArchitect-0.28.0-windows.zip)**, 43 MB
 
-- The map is now 16 by 16 kilometres, one river long: glacier, highlands, your valley, a great forest and the lowlands.
-- Each region has its own hills, woods, gold, hard rock and land price. A new mine asks where you want to begin.
-- New: a map of the whole world, in the bar at the top or with M. Click a place and you are there.
-- Zoom out much further. High peaks are bare rock with snow that never melts.
-- Mines you already have stay exactly as they were, with their own trees. The rest of the map simply lies around them.
-- A piece of ground, such as a cut or a dump, can be at most 2 km long or wide.
+- Run several mines at once. Buy a plot more than 1.2 km from your gate and a new location opens there, with its own gate and its own machines.
+- New machines go to the location you are looking at. Every machine stays at its own mine: work, diesel and workshop are all found there.
+- Send a free machine to another mine. It drives out by the gate and arrives a little later, for a fee.
+- Hire a foreman for each location: he divides free machines over the cuts, puts empty cuts back and rents what is short, within your budget.
+- New overview in the bar: Locations. The map shows a flag at every mine, and the bottleneck is now worked out for each mine.
+- Every extra location lets you have 20 more machines, up to 100.
 
 1. Unpack the zip and start `GoldfieldArchitect.exe`.
 2. The file is not signed, so Windows may warn about an unknown publisher. Choose *More info*, then *Run anyway*.
