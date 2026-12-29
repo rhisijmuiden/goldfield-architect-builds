@@ -1,31 +1,31 @@
-MEUCIQDxkwk6s3byv/1biDu6TTI40QfRKkDDUqGfABrgFFEqBQIgT165vJ3pjemK8AOUJjMb0ao0HX/JnXq6uIDr0ttfl6Y=
+MEYCIQC7fb4MlDMIRzt6G/5m8lZWWYMY2rh2IRN7qrxMZXr+RwIhAI9oc2mRZi4tR2aQ+qFrfsMNskSkvsuAZpdnJQtLToHu
 {
  "game": "goldfield-architect",
  "channel": "test",
- "version": "0.25.0",
- "serial": 1798524065,
+ "version": "0.26.0",
+ "serial": 1798528973,
  "date": "2026-12-29",
- "file": "builds/GoldfieldArchitect-0.25.0-windows.zip",
- "size": 42769966,
- "sha256": "6335df2cd747f5b73327e7334b901637f1a470a85e717e83d715618c84451b7e",
- "exe_size": 110341064,
- "exe_sha256": "a15847742e27b2f8833d5c6b4f5ab9ce1ea3cc4a8d03252e83748959f4376ea4",
+ "file": "builds/GoldfieldArchitect-0.26.0-windows.zip",
+ "size": 42806050,
+ "sha256": "444cf2e6377a5567df959be0da1519197e2684ec07ab184d8be2817f106aedad",
+ "exe_size": 110379664,
+ "exe_sha256": "d1e6bacbe27bc318a68e4c189ac95a3cff233bbc2ae66bc8fda58d3f24812467",
  "notes": {
   "en": [
-   "Spring: the snow melts. Meltwater runs over the edge into your cuts, and you see it run. Pumps get rid of it.",
-   "High water: after winter the river rises, turns brown, carries ice floes and covers the low ground along it. The more snow, the higher.",
-   "New: dikes, in the River group. You see where the water will come while you draw. A dozer throws them up from real ground.",
-   "Roads go over a dike with an easy slope, ditches go through it with a pipe.",
-   "Season tells when the river rises, how far, and which of your parts get wet. There is a map layer for it as well.",
-   "Bridges need more culverts in spring: with five all of the water fits through."
+   "Putting the land back: click an exhausted cut and close it. Trucks bring the ground back from your dumps, dozers fill the hole.",
+   "Then the topsoil comes back, a hired tank truck sows, and grass and young trees grow. In the end nothing shows there was a mine.",
+   "Opening a cut now takes a bond of 12 euros a square metre. You get it back in parts while the land is put back.",
+   "Short of ground, or tired of trucks? Make it a lake, with green banks. That pays most of the bond too.",
+   "The cut says what it is doing and what it is waiting for: ground, a dozer, trucks or dry land.",
+   "Older mines keep going: their cuts get the bond as a present."
   ],
   "nl": [
-   "Voorjaar: de sneeuw smelt. Smeltwater loopt over de rand je cuts in, en dat zie je lopen. Pompen werken het weg.",
-   "Hoogwater: na de winter stijgt de rivier, wordt bruin, voert ijsschotsen mee en zet het lage land erlangs blank. Hoe meer sneeuw, hoe hoger.",
-   "Nieuw: dijken, in de groep Rivier. Tijdens het tekenen zie je waar het water komt. Een dozer werpt ze op van echte grond.",
-   "Wegen gaan met een flauwe helling over een dijk, geulen gaan er met een buis doorheen.",
-   "Seizoen vertelt wanneer de rivier stijgt, hoeveel, en welke onderdelen van je mijn nat worden. Er is ook een kaartlaag voor.",
-   "Bruggen hebben in het voorjaar meer duikers nodig: met vijf past al het water erdoor."
+   "Land herstellen: klik op een uitgeputte cut en sluit hem. Trucks halen de grond terug van je stortplaatsen, dozers vullen het gat.",
+   "Daarna komt de teelaarde terug, zaait een gehuurde tankwagen in, en groeien er gras en jonge bomen. Op het eind zie je niet meer dat er een mijn was.",
+   "Een cut openen kost nu een borg van 12 euro per vierkante meter. Die krijg je in delen terug tijdens het herstel.",
+   "Te weinig grond, of geen zin in trucks? Maak er een meer van, met groene oevers. Ook dan krijg je het grootste deel van de borg terug.",
+   "De cut zegt waar hij mee bezig is en waar hij op wacht: grond, een dozer, trucks of droog land.",
+   "Oudere mijnen lopen door: hun cuts krijgen de borg cadeau."
   ]
  }
 }
