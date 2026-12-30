@@ -1,25 +1,27 @@
-MEUCIQDmcS0/2nYDvVYifheijVqo1wI3AtUnMYI/irVjoAmTHgIgRY97SRHjg95DLCxNCFymlXJLN6S5BSmZlMDGWaWcWIc=
+MEUCICf/0jIRw6K8oFeVLLTaPrWWPvyVdyNR7UHs1/m6Y0pmAiEAySHD45pdMh+3yiYuRdh4IBhZQ/shVkC/0/8v6K6zmXg=
 {
  "game": "goldfield-architect",
  "channel": "test",
- "version": "0.38.0",
- "serial": 1798591496,
+ "version": "0.39.0",
+ "serial": 1798595369,
  "date": "2026-12-30",
- "file": "builds/GoldfieldArchitect-0.38.0-windows.zip",
- "size": 43110582,
- "sha256": "c9ee0aef8652a8fe8bcce5af2ba9448c82d2eb7250dd39d82f31395ad9e4bbfe",
- "exe_size": 110706216,
- "exe_sha256": "aac171ed4e18fe33e8a67b952300348112a609338cf75cecad872ca4344a712c",
+ "file": "builds/GoldfieldArchitect-0.39.0-windows.zip",
+ "size": 43140546,
+ "sha256": "9ec36c79409d1fa9c1b9ec7d10ec05845064d1931280a91e4f5ea21d1cb0c08c",
+ "exe_size": 110739048,
+ "exe_sha256": "8b2323eedf180e9f73aa30553fc2c145dba615bf7385a2c03097f722363468b8",
  "notes": {
   "en": [
-   "Trees disappear by themselves where you lay out a paydirt stockpile or a dump site. They fall one after the other. Existing mines get this too.",
-   "Machines no longer drive through trees. They steer around a tree that stands alone, and push over what they cannot avoid in a dense wood.",
-   "Tip: want to sell the wood? Draw a felling area first and let the tree harvester work there before you lay out the stockpile."
+   "Roads come in three widths: 10, 16 and 24 metres. The widest one fits the largest dump trucks both ways. You choose while drawing the road.",
+   "Asphalt: choose it for a new road, or click an existing road. An asphalt paver, tipping trucks and a roller lay it. Machines drive 18% faster on it, and it never gets muddy or dusty.",
+   "Click a road to make it wider or give it asphalt, or do all your roads in one go. Traffic goes on over the old part while the crew works.",
+   "Crossings, bridges and dams grow along with a wider road. Traffic keeps further apart on it."
   ],
   "nl": [
-   "Bomen verdwijnen vanzelf waar je een voorraadberg met goudgrond of een dumpplaats aanlegt. Ze vallen een voor een om. Bestaande mijnen krijgen dit ook.",
-   "Machines rijden niet meer door bomen heen. Om een losse boom rijden ze heen, en in dicht bos duwen ze om wat ze niet kunnen ontwijken.",
-   "Tip: wil je het hout verkopen? Teken dan eerst een kapvak en laat de houtoogstmachine zijn werk doen voordat je de voorraadberg aanlegt."
+   "Wegen zijn er in drie breedtes: 10, 16 en 24 meter. Op de breedste passen de grootste dumptrucks in twee richtingen. Je kiest bij het tekenen.",
+   "Asfalt: kies het bij een nieuwe weg, of klik een bestaande weg aan. Een asfaltmachine, kippende vrachtwagens en een wals leggen het neer. Machines rijden er 18% sneller, en het wordt nooit modderig of stoffig.",
+   "Klik op een weg om hem breder te maken of te asfalteren, of doe al je wegen in een keer. Het verkeer rijdt door over het oude deel terwijl de ploeg werkt.",
+   "Kruisingen, bruggen en dammen groeien mee met een bredere weg. Verkeer houdt er meer afstand van elkaar."
   ]
  }
 }
