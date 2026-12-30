@@ -1,29 +1,29 @@
-MEQCIDmL/n7UaZdPZWeowDkydOdUmkQhTSgPBC29FUBy3Rb6AiBngGX1LII5riWlAfx3tmhtRbJwSaaNm28ewbI6wgW7lA==
+MEUCIQCdTpHNYzEb0l5YHaZdYDb+1RwXF6bZHpnE80ojk4ocYAIgUxViCJ9UdegccQc/xb9XimRec3ZiOiduoyHIPCzlFeI=
 {
  "game": "goldfield-architect",
  "channel": "test",
- "version": "0.42.0",
- "serial": 1798610067,
+ "version": "0.43.0",
+ "serial": 1798615793,
  "date": "2026-12-30",
- "file": "builds/GoldfieldArchitect-0.42.0-windows.zip",
- "size": 43220666,
- "sha256": "16a27f23bb047b0e7cd4bbe01afb2ddf28a7f71afafa68dc81ee93d1c682e68d",
- "exe_size": 110825152,
- "exe_sha256": "8c3045f9084e6ab5a6c3d6ba03b0e04012698629a641c5ff2c4ca395037aa839",
+ "file": "builds/GoldfieldArchitect-0.43.0-windows.zip",
+ "size": 43243046,
+ "sha256": "5ad5791326b5011dfc977c0cda1cc149283c934c84a0a9df8064116d8d1c274a",
+ "exe_size": 110851520,
+ "exe_sha256": "042faa6181d984dde865ed29c868d97d5ff6cfa9b5ccdfba199b4f0813871028",
  "notes": {
   "en": [
-   "Loaded machines are slower than empty ones, pull away and brake more slowly, and feel a hill. A full truck drives about 30% slower.",
-   "The weight shows: tyres press flat, trucks sink on their springs, and the rear goes down furthest.",
-   "Heavy diesels put out a real plume of smoke, thin when they wait and thick and black when they pull a load.",
-   "Machines on wheels turn about their rear axle and move the steering wheel calmly, instead of turning on the spot.",
-   "A long reach stays on the edge of the cut when it goes around its truck."
+   "New trees: spruces with real branches and white birches that turn yellow in autumn and lose their leaves, with shrubs among them.",
+   "Real grass and flowers around the camera, and they go where you dig, build or drive.",
+   "The river mirrors its banks, clouds throw their shadow over the land, and edges and shadows are smoother.",
+   "Choose the picture quality in the menu: low, medium, high or ultra. The game makes a first guess by your graphics card.",
+   "A loaded truck whose way runs along the edge of the cut no longer turns back and forth there."
   ],
   "nl": [
-   "Geladen machines zijn trager dan lege, trekken en remmen rustiger en voelen een helling. Een volle truck rijdt zo'n 30% langzamer.",
-   "Je ziet het gewicht: banden drukken plat, trucks zakken door hun veren en de achterkant gaat het diepst.",
-   "Zware diesels geven een echte rookpluim, dun als ze wachten en dik en zwart als ze een vracht trekken.",
-   "Machines op wielen draaien om hun achteras en sturen rustig in, in plaats van op de plek te tollen.",
-   "Een lange giek blijft op de rand van de cut als hij om zijn truck heen moet."
+   "Nieuwe bomen: sparren met echte takken en witte berken die in de herfst geel worden en hun blad verliezen, met struiken ertussen.",
+   "Echt gras en bloemen rond de camera, en die verdwijnen waar je graaft, bouwt of rijdt.",
+   "De rivier weerspiegelt zijn oevers, wolken trekken hun schaduw over het land, en randen en schaduwen zijn gladder.",
+   "Kies de beeldkwaliteit in het menu: laag, middel, hoog of ultra. Het spel doet een eerste gok op basis van je videokaart.",
+   "Een volle truck die langs de rand van de cut moet, blijft daar niet meer heen en weer steken."
   ]
  }
 }
