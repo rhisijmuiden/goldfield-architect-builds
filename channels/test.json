@@ -1,29 +1,25 @@
-MEUCIQCdTpHNYzEb0l5YHaZdYDb+1RwXF6bZHpnE80ojk4ocYAIgUxViCJ9UdegccQc/xb9XimRec3ZiOiduoyHIPCzlFeI=
+MEYCIQCYJXVDgdImURdSbya8eNjTIcgkwtAqJGTdoX7H0VTC2QIhAIplX8Dn8tCI6irU0v8wsLnKOesiD+c2Hn49Wfg3lzcA
 {
  "game": "goldfield-architect",
  "channel": "test",
- "version": "0.43.0",
- "serial": 1798615793,
+ "version": "0.43.1",
+ "serial": 1798618916,
  "date": "2026-12-30",
- "file": "builds/GoldfieldArchitect-0.43.0-windows.zip",
- "size": 43243046,
- "sha256": "5ad5791326b5011dfc977c0cda1cc149283c934c84a0a9df8064116d8d1c274a",
- "exe_size": 110851520,
- "exe_sha256": "042faa6181d984dde865ed29c868d97d5ff6cfa9b5ccdfba199b4f0813871028",
+ "file": "builds/GoldfieldArchitect-0.43.1-windows.zip",
+ "size": 43244939,
+ "sha256": "6f79fa828fbd061d2282ec8ff87d13a718dbb3c9c7dfe3d976f04e98b382aced",
+ "exe_size": 110854576,
+ "exe_sha256": "a981a4a83ec34cdfe3d605d5562c8d5bc762efc3838caa1aa8b8b90f182c05aa",
  "notes": {
   "en": [
-   "New trees: spruces with real branches and white birches that turn yellow in autumn and lose their leaves, with shrubs among them.",
-   "Real grass and flowers around the camera, and they go where you dig, build or drive.",
-   "The river mirrors its banks, clouds throw their shadow over the land, and edges and shadows are smoother.",
-   "Choose the picture quality in the menu: low, medium, high or ultra. The game makes a first guess by your graphics card.",
-   "A loaded truck whose way runs along the edge of the cut no longer turns back and forth there."
+   "A stockpile is mixed now: every bucket holds what the whole heap is made of. Before, a loader could feed the plant bucket after bucket of worthless ground, and the first gold was a matter of luck.",
+   "The gold content of a stockpile counts the waste in it, and loaders pick the heap that really holds the most.",
+   "A bulldozer that finishes a closed cut no longer pushes ground into a ditch beside it."
   ],
   "nl": [
-   "Nieuwe bomen: sparren met echte takken en witte berken die in de herfst geel worden en hun blad verliezen, met struiken ertussen.",
-   "Echt gras en bloemen rond de camera, en die verdwijnen waar je graaft, bouwt of rijdt.",
-   "De rivier weerspiegelt zijn oevers, wolken trekken hun schaduw over het land, en randen en schaduwen zijn gladder.",
-   "Kies de beeldkwaliteit in het menu: laag, middel, hoog of ultra. Het spel doet een eerste gok op basis van je videokaart.",
-   "Een volle truck die langs de rand van de cut moet, blijft daar niet meer heen en weer steken."
+   "Een voorraadberg is nu echt gemengd: in elke bak zit waar de hele berg uit bestaat. Eerst kon een shovel de wasplant bak na bak waardeloze grond voeren, en was het eerste goud een kwestie van geluk.",
+   "Het goudgehalte van een voorraadberg telt het afval mee, en shovels kiezen de berg waar echt het meeste in zit.",
+   "Een bulldozer die een gesloten cut afwerkt, duwt geen grond meer in een sloot ernaast."
   ]
  }
 }
