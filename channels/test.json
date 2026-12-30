@@ -1,27 +1,29 @@
-MEYCIQDErmzoWFtuzi7fvHvsivWymbCWfGxEKo/ezlXGzOyRjQIhAOIINeqGPqunBD6qOSplH2d8o+89a9+a1FujCKl6gaAv
+MEQCIDmL/n7UaZdPZWeowDkydOdUmkQhTSgPBC29FUBy3Rb6AiBngGX1LII5riWlAfx3tmhtRbJwSaaNm28ewbI6wgW7lA==
 {
  "game": "goldfield-architect",
  "channel": "test",
- "version": "0.41.0",
- "serial": 1798606762,
+ "version": "0.42.0",
+ "serial": 1798610067,
  "date": "2026-12-30",
- "file": "builds/GoldfieldArchitect-0.41.0-windows.zip",
- "size": 43213788,
- "sha256": "3fdc6966eb753c0b12366d412b8545f6a11961d346504c646b1163df306cb5c8",
- "exe_size": 110817632,
- "exe_sha256": "a24cabe04d3c69be2db031cb63cd7c42da015b4d630d77a9ee30ad3e91fe24a4",
+ "file": "builds/GoldfieldArchitect-0.42.0-windows.zip",
+ "size": 43220666,
+ "sha256": "16a27f23bb047b0e7cd4bbe01afb2ddf28a7f71afafa68dc81ee93d1c682e68d",
+ "exe_size": 110825152,
+ "exe_sha256": "8c3045f9084e6ab5a6c3d6ba03b0e04012698629a641c5ff2c4ca395037aa839",
  "notes": {
   "en": [
-   "An autostacker you place yourself, in three sizes. It comes with a stockpile in front of it, which you can turn into a dump site as long as it is empty. Just let a conveyor end at its foot.",
-   "The separate hopper may stand in a cut now. It is set down once the topsoil is gone, sinks along with the digging, and its conveyor carries everything over the edge.",
-   "A loading bin at the top fills dump trucks from that conveyor, paydirt and other ground apart. The trucks of that cut queue there one by one and no longer drive into the pit.",
-   "All of this gets its power from the conveyor. You find it under Conveyors."
+   "Loaded machines are slower than empty ones, pull away and brake more slowly, and feel a hill. A full truck drives about 30% slower.",
+   "The weight shows: tyres press flat, trucks sink on their springs, and the rear goes down furthest.",
+   "Heavy diesels put out a real plume of smoke, thin when they wait and thick and black when they pull a load.",
+   "Machines on wheels turn about their rear axle and move the steering wheel calmly, instead of turning on the spot.",
+   "A long reach stays on the edge of the cut when it goes around its truck."
   ],
   "nl": [
-   "Een autostacker die je zelf neerzet, in drie maten. Hij krijgt een voorraadberg voor zijn neus, en zolang die leeg is maak je er met een klik een dumpplaats van. Laat een transportband bij zijn voet eindigen.",
-   "De losse hopper mag nu in een cut staan. Hij wordt neergezet zodra de teelaarde weg is, zakt mee met het graven en zijn band brengt alles over de rand naar boven.",
-   "Een laadbunker bovenaan vult dump trucks vanaf die band, goudgrond en restgrond apart. De trucks van die cut staan daar netjes op hun beurt te wachten en rijden de put niet meer in.",
-   "Dit alles krijgt stroom via de transportband. Je vindt het onder Transportbanden."
+   "Geladen machines zijn trager dan lege, trekken en remmen rustiger en voelen een helling. Een volle truck rijdt zo'n 30% langzamer.",
+   "Je ziet het gewicht: banden drukken plat, trucks zakken door hun veren en de achterkant gaat het diepst.",
+   "Zware diesels geven een echte rookpluim, dun als ze wachten en dik en zwart als ze een vracht trekken.",
+   "Machines op wielen draaien om hun achteras en sturen rustig in, in plaats van op de plek te tollen.",
+   "Een lange giek blijft op de rand van de cut als hij om zijn truck heen moet."
   ]
  }
 }
