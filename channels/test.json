@@ -1,33 +1,25 @@
-MEUCIQCEKeN//wfJQd62Z4r5L5t5HaQk8lUu7t9gaBqxQ/imTQIgKZPiIRaYbv0zdm2tWcR6+ehjIlG0d/RsrKxuqmX1+t0=
+MEUCIQDmcS0/2nYDvVYifheijVqo1wI3AtUnMYI/irVjoAmTHgIgRY97SRHjg95DLCxNCFymlXJLN6S5BSmZlMDGWaWcWIc=
 {
  "game": "goldfield-architect",
  "channel": "test",
- "version": "0.37.0",
- "serial": 1798586311,
- "date": "2026-12-29",
- "file": "builds/GoldfieldArchitect-0.37.0-windows.zip",
- "size": 43105660,
- "sha256": "fce6a22af9851f36c086981c7732f36c02e74258d54116fa90a57e8b5802034a",
- "exe_size": 110701648,
- "exe_sha256": "3264a3ed0e907bc240d8d0b719d4d04c09b86f1ff27ae22acf6b98edfb747aea",
+ "version": "0.38.0",
+ "serial": 1798591496,
+ "date": "2026-12-30",
+ "file": "builds/GoldfieldArchitect-0.38.0-windows.zip",
+ "size": 43110582,
+ "sha256": "c9ee0aef8652a8fe8bcce5af2ba9448c82d2eb7250dd39d82f31395ad9e4bbfe",
+ "exe_size": 110706216,
+ "exe_sha256": "aac171ed4e18fe33e8a67b952300348112a609338cf75cecad872ca4344a712c",
  "notes": {
   "en": [
-   "Tree harvester in two sizes. It grips a tree, saws it off, lays it down and pulls it through its head, and leaves the logs in stacks.",
-   "It clears new cuts before the bulldozers start, and felling areas that you draw yourself. You find those under Earthworks.",
-   "Log truck in two sizes. It loads the stacks with its own crane and drives the wood out of the gate for €58 per m³.",
-   "Without these machines the bulldozers clear the forest as before, but then the wood brings in nothing.",
-   "Long-reach excavator in two sizes, with an arm that reaches 19 or 25 m. It stands on the edge of the cut and digs from there, also when the cut is under water.",
-   "Dump trucks are loaded beside it at the top, so they do not have to go down the ramp. A belt works as well.",
-   "Works together with an excavator in the same cut: the long reach takes the edges, the excavator the middle."
+   "Trees disappear by themselves where you lay out a paydirt stockpile or a dump site. They fall one after the other. Existing mines get this too.",
+   "Machines no longer drive through trees. They steer around a tree that stands alone, and push over what they cannot avoid in a dense wood.",
+   "Tip: want to sell the wood? Draw a felling area first and let the tree harvester work there before you lay out the stockpile."
   ],
   "nl": [
-   "Houtoogstmachine in twee maten. Die pakt een boom, zaagt hem af, legt hem neer, trekt hem door zijn kop en laat de stammen op stapels achter.",
-   "Hij maakt nieuwe cuts vrij voordat de bulldozers beginnen, en kapvakken die je zelf tekent. Die staan onder Grondwerk.",
-   "Houtwagen in twee maten. Die laadt de stapels met zijn eigen kraan en rijdt het hout de poort uit voor €58 per m³.",
-   "Zonder deze machines ruimen de bulldozers het bos op zoals voorheen, maar dan levert het hout niets op.",
-   "Longreach-graafmachine in twee maten, met een arm die 19 of 25 m ver komt. Hij staat op de rand van de cut en graaft vanaf daar, ook als de cut onder water staat.",
-   "Dumptrucks worden boven naast hem geladen en hoeven de oprit niet af. Een transportband kan ook.",
-   "Werkt samen met een graafmachine in dezelfde cut: de longreach pakt de randen, de graafmachine het midden."
+   "Bomen verdwijnen vanzelf waar je een voorraadberg met goudgrond of een dumpplaats aanlegt. Ze vallen een voor een om. Bestaande mijnen krijgen dit ook.",
+   "Machines rijden niet meer door bomen heen. Om een losse boom rijden ze heen, en in dicht bos duwen ze om wat ze niet kunnen ontwijken.",
+   "Tip: wil je het hout verkopen? Teken dan eerst een kapvak en laat de houtoogstmachine zijn werk doen voordat je de voorraadberg aanlegt."
   ]
  }
 }

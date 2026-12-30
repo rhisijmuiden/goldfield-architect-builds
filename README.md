@@ -2,15 +2,11 @@
 
 A relaxed, ad-free gold mining management game for Windows. This repository only holds finished builds.
 
-**[Test: version 0.37.0](https://github.com/rhisijmuiden/goldfield-architect-builds/raw/main/builds/GoldfieldArchitect-0.37.0-windows.zip)**, 43 MB
+**[Test: version 0.38.0](https://github.com/rhisijmuiden/goldfield-architect-builds/raw/main/builds/GoldfieldArchitect-0.38.0-windows.zip)**, 43 MB
 
-- Tree harvester in two sizes. It grips a tree, saws it off, lays it down and pulls it through its head, and leaves the logs in stacks.
-- It clears new cuts before the bulldozers start, and felling areas that you draw yourself. You find those under Earthworks.
-- Log truck in two sizes. It loads the stacks with its own crane and drives the wood out of the gate for €58 per m³.
-- Without these machines the bulldozers clear the forest as before, but then the wood brings in nothing.
-- Long-reach excavator in two sizes, with an arm that reaches 19 or 25 m. It stands on the edge of the cut and digs from there, also when the cut is under water.
-- Dump trucks are loaded beside it at the top, so they do not have to go down the ramp. A belt works as well.
-- Works together with an excavator in the same cut: the long reach takes the edges, the excavator the middle.
+- Trees disappear by themselves where you lay out a paydirt stockpile or a dump site. They fall one after the other. Existing mines get this too.
+- Machines no longer drive through trees. They steer around a tree that stands alone, and push over what they cannot avoid in a dense wood.
+- Tip: want to sell the wood? Draw a felling area first and let the tree harvester work there before you lay out the stockpile.
 
 1. Unpack the zip and start `GoldfieldArchitect.exe`.
 2. The file is not signed, so Windows may warn about an unknown publisher. Choose *More info*, then *Run anyway*.
