@@ -1,27 +1,27 @@
-MEUCICf/0jIRw6K8oFeVLLTaPrWWPvyVdyNR7UHs1/m6Y0pmAiEAySHD45pdMh+3yiYuRdh4IBhZQ/shVkC/0/8v6K6zmXg=
+MEUCIQD1QDk1bU4spVc5rmK5VUvatw/o/E7QSt8An9X7HlVaVAIgbwSdzJwcuHcfN+Evr1AkcJ8KnxEviozFRULDBD79+Gs=
 {
  "game": "goldfield-architect",
  "channel": "test",
- "version": "0.39.0",
- "serial": 1798595369,
+ "version": "0.40.0",
+ "serial": 1798601952,
  "date": "2026-12-30",
- "file": "builds/GoldfieldArchitect-0.39.0-windows.zip",
- "size": 43140546,
- "sha256": "9ec36c79409d1fa9c1b9ec7d10ec05845064d1931280a91e4f5ea21d1cb0c08c",
- "exe_size": 110739048,
- "exe_sha256": "8b2323eedf180e9f73aa30553fc2c145dba615bf7385a2c03097f722363468b8",
+ "file": "builds/GoldfieldArchitect-0.40.0-windows.zip",
+ "size": 43161288,
+ "sha256": "88360274161dfc4a6efdebacd9adacaa04d719091f404e0ae67107204c8973b5",
+ "exe_size": 110760232,
+ "exe_sha256": "634f8b9514cf9bf7af4f637b51c89c0229f93c47da08dd43517b3f5058b2cae0",
  "notes": {
   "en": [
-   "Roads come in three widths: 10, 16 and 24 metres. The widest one fits the largest dump trucks both ways. You choose while drawing the road.",
-   "Asphalt: choose it for a new road, or click an existing road. An asphalt paver, tipping trucks and a roller lay it. Machines drive 18% faster on it, and it never gets muddy or dusty.",
-   "Click a road to make it wider or give it asphalt, or do all your roads in one go. Traffic goes on over the old part while the crew works.",
-   "Crossings, bridges and dams grow along with a wider road. Traffic keeps further apart on it."
+   "Power poles stand two to four times as far apart. A pole appears by itself where something connects. Everything that has power keeps it.",
+   "Water pipes go around buildings, stockpiles, pits and ponds. Build something on top of a pipe and the pipe moves aside.",
+   "New pipes: galvanised steel with flanges, bolts, sleepers and a gate valve behind the diesel pumps, black plastic with a coloured stripe for the rest. They run under roads now, and over each other.",
+   "Conveyors join in closed transfer stations: the upper belt ends above the next one, with a hood and a chute in between."
   ],
   "nl": [
-   "Wegen zijn er in drie breedtes: 10, 16 en 24 meter. Op de breedste passen de grootste dumptrucks in twee richtingen. Je kiest bij het tekenen.",
-   "Asfalt: kies het bij een nieuwe weg, of klik een bestaande weg aan. Een asfaltmachine, kippende vrachtwagens en een wals leggen het neer. Machines rijden er 18% sneller, en het wordt nooit modderig of stoffig.",
-   "Klik op een weg om hem breder te maken of te asfalteren, of doe al je wegen in een keer. Het verkeer rijdt door over het oude deel terwijl de ploeg werkt.",
-   "Kruisingen, bruggen en dammen groeien mee met een bredere weg. Verkeer houdt er meer afstand van elkaar."
+   "Stroompalen staan twee tot vier keer zo ver uit elkaar. Waar iets aansluit komt vanzelf een paal. Wat stroom had, houdt stroom.",
+   "Waterleidingen lopen om gebouwen, voorraadbergen, putten en vijvers heen. Bouw je iets op een leiding, dan gaat de leiding opzij.",
+   "Nieuwe leidingen: verzinkt staal met flenzen, bouten, onderleggers en een afsluiter achter de dieselpompen, zwart kunststof met een gekleurde streep voor de rest. Ze gaan nu onder wegen door, en over elkaar heen.",
+   "Transportbanden sluiten aan in gesloten overstortpunten: de bovenste band eindigt boven de volgende, met een kap en een stortkoker ertussen."
   ]
  }
 }
