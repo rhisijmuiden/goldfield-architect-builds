@@ -1,29 +1,27 @@
-MEQCIEqH+rCtgcepy1S8kXyUJbgucAnBwGUrjpXSz5iWYNETAiA6C+5vUTNSrK7TjpceeDtjQtSZljZfEzK9Z9L8cSIXuQ==
+MEUCIG5xaLTwEIAZozoaq2t3Avf+bf3PO91g9UvLTEsq4pgLAiEArROFQTxOEzE34bYr5w9YEB9lHNA7zLcOwzqxuSoEpcs=
 {
  "game": "goldfield-architect",
  "channel": "test",
- "version": "0.47.0",
- "serial": 1798835543,
+ "version": "0.48.0",
+ "serial": 1798841869,
  "date": "2027-01-01",
- "file": "builds/GoldfieldArchitect-0.47.0-windows.zip",
- "size": 43508257,
- "sha256": "6adb31a3013c9ed5043845df548407ac3bf9c5b166e46bf29f9789e7f878f130",
- "exe_size": 111146240,
- "exe_sha256": "38304ef4f7fd9fa1177899806cc622e93c17fa691aa8bb6d3548a6afdd2bd927",
+ "file": "builds/GoldfieldArchitect-0.48.0-windows.zip",
+ "size": 50416621,
+ "sha256": "a72c195f6aa852b8aa86dddaf3a2527f8cfd2907913d60aad9ed061d27a3f791",
+ "exe_size": 134388520,
+ "exe_sha256": "b193a6ac94724b1554b065f9d9ea8fac5f91b6080f766ec5803c104970eb7722",
  "notes": {
   "en": [
-   "Storms: dark clouds, slanting rain, lightning with thunder that follows later the further away it is, and trees that bend in the wind.",
-   "In the cold a storm is a blizzard. After a shower there may be a rainbow.",
-   "Showers now differ: from drizzle to a downpour. Drops splash on the ground and machines turn on their lights.",
-   "The season screen says when the next storm comes. There you can also choose a storm yourself, and in photo mode too.",
-   "From high above rain and mist are thinner, so you can still run your mine. Flashes of lightning can be turned off in the menu."
+   "The forest is new, modelled in Blender: spruces with real needles, birches, Scots pines and here and there a dead tree.",
+   "On the forest floor grow ferns, bilberries, young spruces and mushrooms. Stumps, fallen trunks and mossy boulders lie between them.",
+   "Reeds grow along the river, and the rocks there have a new shape.",
+   "Trees bend further in a storm. Rain fades out softly and the leaves in the wind are really leaves."
   ],
   "nl": [
-   "Storm: donkere wolken, schuine regen, bliksem met donder die later komt naarmate hij verder weg is, en bomen die buigen in de wind.",
-   "Bij kou is een storm een sneeuwstorm. Na een bui kan er een regenboog staan.",
-   "Buien verschillen nu: van motregen tot stortbui. Druppels spatten op de grond en machines doen hun lichten aan.",
-   "Het seizoenscherm zegt wanneer de volgende storm komt. Daar kun je ook zelf een storm kiezen, en in de fotomodus ook.",
-   "Van bovenaf zijn regen en mist dunner, zodat je je mijn kunt blijven leiden. Lichtflitsen kun je uitzetten in het menu."
+   "Het bos is nieuw, gemaakt in Blender: sparren met echte naalden, berken, grove dennen en hier en daar een dode boom.",
+   "Op de bosgrond groeien varens, bosbessen, jonge sparren en paddenstoelen. Daartussen liggen stronken, omgevallen stammen en bemoste keien.",
+   "Langs de rivier groeit riet, en de rotsen daar hebben een nieuwe vorm.",
+   "Bomen buigen verder door in een storm. Regen loopt zacht weg en de blaadjes in de wind zijn echte blaadjes."
   ]
  }
 }
