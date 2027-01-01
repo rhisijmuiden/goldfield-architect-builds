@@ -1,25 +1,25 @@
-MEQCIFYTZJD+9BZ2mfs+zq4I0gFO4KbtWqRh7cnWujxNDd/MAiA+Zoq1DZDk9QXFV0Bwm/8y7esGHmzLTzehIWQACijn1w==
+MEQCIEusE+wpJYQai3jGxJY9VFkemymbZpfTe0KKeGdDXYO0AiBOBeVnDmtZKe8DFHgMZkOGlu+ZG6VhV9d7MmIh3EoXGw==
 {
  "game": "goldfield-architect",
  "channel": "test",
- "version": "0.45.1",
- "serial": 1798812485,
+ "version": "0.46.0",
+ "serial": 1798832163,
  "date": "2027-01-01",
- "file": "builds/GoldfieldArchitect-0.45.1-windows.zip",
- "size": 43432315,
- "sha256": "cd9be6d98d68da284dfa82b449e47ca363b41ad3ff2d3f06d331586ba2130592",
- "exe_size": 111049776,
- "exe_sha256": "86260fa4ba9b91838c3bc97b2a9576d8b6d319d399a938e90e218798aec287f2",
+ "file": "builds/GoldfieldArchitect-0.46.0-windows.zip",
+ "size": 43443370,
+ "sha256": "7b1bab89f779fe5945b5fc9d4fca52ea9547b868ab168a592f942a1deb94d40c",
+ "exe_size": 111062840,
+ "exe_sha256": "8e2202d962ddd576fdeff16b46e04337ae52d6f54a4ce7c5b88d710ab535c1b5",
  "notes": {
   "en": [
-   "Hoses and pipes go over the earth wall of a pond instead of through it, and reach the water on the other side.",
-   "Pumps stand beside that wall. A new pipe goes around a pump that is already there.",
-   "Power poles no longer stand in a pond, in its wall or on a pipe, and no tree grows through a pipe."
+   "Machines no longer drive through water pipes and hoses. Where they have to cross one off the road, the pipe goes under the ground, with gravel over it and posts at the corners.",
+   "Machines steer for a crossing that is there already, and keep their distance when they drive along a pipe.",
+   "They go around electric pumps too, not only around the large diesel ones."
   ],
   "nl": [
-   "Slangen en leidingen lopen over de aarden wal van een vijver in plaats van erdoorheen, en komen aan de andere kant echt in het water.",
-   "Pompen staan naast die wal. Een nieuwe leiding gaat om een pomp heen die er al staat.",
-   "Stroompalen staan niet meer in een vijver, in de wal of op een leiding, en er groeit geen boom meer door een leiding."
+   "Machines rijden niet meer door waterleidingen en slangen. Waar ze er buiten de weg een moeten kruisen, gaat de leiding onder de grond door, met grind erover en paaltjes op de hoeken.",
+   "Machines sturen naar een oversteekplaats die er al is, en houden afstand als ze langs een leiding rijden.",
+   "Ook om elektrische pompen rijden ze nu heen, niet alleen om de grote dieselpompen."
   ]
  }
 }
