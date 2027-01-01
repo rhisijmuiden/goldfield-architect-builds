@@ -1,29 +1,31 @@
-MEQCIAwabLQndsDnCVo/cFEJWocPTLTawY6M9wD4jIgYIdW/AiBJyNo78NZuCKO+V81RG82kgWei7vdn7yDDNESglgEk4Q==
+MEUCIEUqf8tdM8lOfOh0dy5736rVnFZm1KICv8SJIBu8OnsVAiEAoQcU0NdwkU9H1He8i0HmUWSsEPR7Ce0B/XEjcatI2b4=
 {
  "game": "goldfield-architect",
  "channel": "test",
- "version": "0.44.0",
- "serial": 1798769954,
+ "version": "0.45.0",
+ "serial": 1798779172,
  "date": "2027-01-01",
- "file": "builds/GoldfieldArchitect-0.44.0-windows.zip",
- "size": 43419159,
- "sha256": "fcefb77bfecef0364c7a3c90e1ef9431742b38a946bbaa3581fdf498a48c7c56",
- "exe_size": 111033320,
- "exe_sha256": "b38ea01e22da61bf9de9651902bad969f2b8b78a86a206da04723ef58b3d2022",
+ "file": "builds/GoldfieldArchitect-0.45.0-windows.zip",
+ "size": 43425230,
+ "sha256": "e47e0619205047f7b469a34eec74b5b4229cc721e13f16ee8ea822bcf893aef8",
+ "exe_size": 111043760,
+ "exe_sha256": "2c19948e4d846a0a5805960730879407c55e04bad1a1438a50a0167f9646f64f",
  "notes": {
   "en": [
-   "Somebody sits in the cabs now: drivers work the levers or the wheel, look where they are going and look over the shoulder when they reverse.",
-   "Excavators really dig: the teeth go in steep, run flat through the ground and come up while the bucket closes, and the cab leans along. The last sticky ground gets knocked out of the bucket.",
-   "Wheel loaders push into a heap and roll the bucket back in two bites, and drive off with it just above the ground.",
-   "Hoses over the joints of excavators, loaders and dump trucks bend along.",
-   "Loads in buckets, beds and in front of blades are lumps and stones now, without spikes."
+   "Tested on a real graphics card for the first time, and a lot faster: the ground takes about half the work it did, so Medium and High show around 30 to 35% less time per frame.",
+   "No more hitch every time a road or pond is drawn again.",
+   "Plan lines are thin and no longer glow in the dark. The yellow sheet over cuts is gone, so the soil has its own colour, also at night.",
+   "Ponds have a real earth wall, and water mirrors its banks without grain.",
+   "Roads are less white and fray out where they stop. Walls of a cut show stones instead of smears. Spruces far away have branches.",
+   "One border around your land instead of a line around every plot. Less haze at dusk, brighter light masts."
   ],
   "nl": [
-   "Er zit nu iemand in de cabines: bestuurders bedienen de hendels of het stuur, kijken waar ze heen gaan en kijken over hun schouder als ze achteruitrijden.",
-   "Graafmachines graven echt: de tanden gaan er steil in, lopen vlak door de grond en komen omhoog terwijl de bak dichtgaat, en de cabine helt mee. De laatste plakkende grond wordt uit de bak geschud.",
-   "Shovels duwen zich een hoop in, rollen de bak in twee happen terug en rijden weg met de bak net boven de grond.",
-   "Slangen over de gewrichten van graafmachines, shovels en dumptrucks buigen mee.",
-   "De lading in bakken, laadbakken en voor bladen bestaat nu uit kluiten en stenen, zonder punten."
+   "Voor het eerst op een echte videokaart getest, en een stuk sneller: de grond kost ongeveer de helft van het werk, waardoor Gemiddeld en Hoog zo'n 30 tot 35% minder tijd per beeld nodig hebben.",
+   "Geen hapering meer elke keer dat een weg of vijver opnieuw getekend wordt.",
+   "Planlijnen zijn dun en gloeien niet meer in het donker. Het gele vel over de cuts is weg, dus de grond heeft zijn eigen kleur, ook 's nachts.",
+   "Vijvers hebben een echte aarden wal en het water spiegelt de oevers zonder korrels.",
+   "Wegen zijn minder wit en rafelen uit waar ze ophouden. Wanden van een cut laten stenen zien in plaats van vegen. Verre sparren hebben takken.",
+   "Eén grens om je eigen land in plaats van een lijn om elk perceel. Minder nevel in de schemering, fellere lichtmasten."
   ]
  }
 }

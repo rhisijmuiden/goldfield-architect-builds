@@ -2,13 +2,14 @@
 
 A relaxed, ad-free gold mining management game for Windows. This repository only holds finished builds.
 
-**[Test: version 0.44.0](https://github.com/rhisijmuiden/goldfield-architect-builds/raw/main/builds/GoldfieldArchitect-0.44.0-windows.zip)**, 43 MB
+**[Test: version 0.45.0](https://github.com/rhisijmuiden/goldfield-architect-builds/raw/main/builds/GoldfieldArchitect-0.45.0-windows.zip)**, 43 MB
 
-- Somebody sits in the cabs now: drivers work the levers or the wheel, look where they are going and look over the shoulder when they reverse.
-- Excavators really dig: the teeth go in steep, run flat through the ground and come up while the bucket closes, and the cab leans along. The last sticky ground gets knocked out of the bucket.
-- Wheel loaders push into a heap and roll the bucket back in two bites, and drive off with it just above the ground.
-- Hoses over the joints of excavators, loaders and dump trucks bend along.
-- Loads in buckets, beds and in front of blades are lumps and stones now, without spikes.
+- Tested on a real graphics card for the first time, and a lot faster: the ground takes about half the work it did, so Medium and High show around 30 to 35% less time per frame.
+- No more hitch every time a road or pond is drawn again.
+- Plan lines are thin and no longer glow in the dark. The yellow sheet over cuts is gone, so the soil has its own colour, also at night.
+- Ponds have a real earth wall, and water mirrors its banks without grain.
+- Roads are less white and fray out where they stop. Walls of a cut show stones instead of smears. Spruces far away have branches.
+- One border around your land instead of a line around every plot. Less haze at dusk, brighter light masts.
 
 1. Unpack the zip and start `GoldfieldArchitect.exe`.
 2. The file is not signed, so Windows may warn about an unknown publisher. Choose *More info*, then *Run anyway*.
