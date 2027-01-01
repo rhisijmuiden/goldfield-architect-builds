@@ -1,31 +1,25 @@
-MEUCIEUqf8tdM8lOfOh0dy5736rVnFZm1KICv8SJIBu8OnsVAiEAoQcU0NdwkU9H1He8i0HmUWSsEPR7Ce0B/XEjcatI2b4=
+MEQCIFYTZJD+9BZ2mfs+zq4I0gFO4KbtWqRh7cnWujxNDd/MAiA+Zoq1DZDk9QXFV0Bwm/8y7esGHmzLTzehIWQACijn1w==
 {
  "game": "goldfield-architect",
  "channel": "test",
- "version": "0.45.0",
- "serial": 1798779172,
+ "version": "0.45.1",
+ "serial": 1798812485,
  "date": "2027-01-01",
- "file": "builds/GoldfieldArchitect-0.45.0-windows.zip",
- "size": 43425230,
- "sha256": "e47e0619205047f7b469a34eec74b5b4229cc721e13f16ee8ea822bcf893aef8",
- "exe_size": 111043760,
- "exe_sha256": "2c19948e4d846a0a5805960730879407c55e04bad1a1438a50a0167f9646f64f",
+ "file": "builds/GoldfieldArchitect-0.45.1-windows.zip",
+ "size": 43432315,
+ "sha256": "cd9be6d98d68da284dfa82b449e47ca363b41ad3ff2d3f06d331586ba2130592",
+ "exe_size": 111049776,
+ "exe_sha256": "86260fa4ba9b91838c3bc97b2a9576d8b6d319d399a938e90e218798aec287f2",
  "notes": {
   "en": [
-   "Tested on a real graphics card for the first time, and a lot faster: the ground takes about half the work it did, so Medium and High show around 30 to 35% less time per frame.",
-   "No more hitch every time a road or pond is drawn again.",
-   "Plan lines are thin and no longer glow in the dark. The yellow sheet over cuts is gone, so the soil has its own colour, also at night.",
-   "Ponds have a real earth wall, and water mirrors its banks without grain.",
-   "Roads are less white and fray out where they stop. Walls of a cut show stones instead of smears. Spruces far away have branches.",
-   "One border around your land instead of a line around every plot. Less haze at dusk, brighter light masts."
+   "Hoses and pipes go over the earth wall of a pond instead of through it, and reach the water on the other side.",
+   "Pumps stand beside that wall. A new pipe goes around a pump that is already there.",
+   "Power poles no longer stand in a pond, in its wall or on a pipe, and no tree grows through a pipe."
   ],
   "nl": [
-   "Voor het eerst op een echte videokaart getest, en een stuk sneller: de grond kost ongeveer de helft van het werk, waardoor Gemiddeld en Hoog zo'n 30 tot 35% minder tijd per beeld nodig hebben.",
-   "Geen hapering meer elke keer dat een weg of vijver opnieuw getekend wordt.",
-   "Planlijnen zijn dun en gloeien niet meer in het donker. Het gele vel over de cuts is weg, dus de grond heeft zijn eigen kleur, ook 's nachts.",
-   "Vijvers hebben een echte aarden wal en het water spiegelt de oevers zonder korrels.",
-   "Wegen zijn minder wit en rafelen uit waar ze ophouden. Wanden van een cut laten stenen zien in plaats van vegen. Verre sparren hebben takken.",
-   "Eén grens om je eigen land in plaats van een lijn om elk perceel. Minder nevel in de schemering, fellere lichtmasten."
+   "Slangen en leidingen lopen over de aarden wal van een vijver in plaats van erdoorheen, en komen aan de andere kant echt in het water.",
+   "Pompen staan naast die wal. Een nieuwe leiding gaat om een pomp heen die er al staat.",
+   "Stroompalen staan niet meer in een vijver, in de wal of op een leiding, en er groeit geen boom meer door een leiding."
   ]
  }
 }
