@@ -1,25 +1,29 @@
-MEQCIEusE+wpJYQai3jGxJY9VFkemymbZpfTe0KKeGdDXYO0AiBOBeVnDmtZKe8DFHgMZkOGlu+ZG6VhV9d7MmIh3EoXGw==
+MEQCIEqH+rCtgcepy1S8kXyUJbgucAnBwGUrjpXSz5iWYNETAiA6C+5vUTNSrK7TjpceeDtjQtSZljZfEzK9Z9L8cSIXuQ==
 {
  "game": "goldfield-architect",
  "channel": "test",
- "version": "0.46.0",
- "serial": 1798832163,
+ "version": "0.47.0",
+ "serial": 1798835543,
  "date": "2027-01-01",
- "file": "builds/GoldfieldArchitect-0.46.0-windows.zip",
- "size": 43443370,
- "sha256": "7b1bab89f779fe5945b5fc9d4fca52ea9547b868ab168a592f942a1deb94d40c",
- "exe_size": 111062840,
- "exe_sha256": "8e2202d962ddd576fdeff16b46e04337ae52d6f54a4ce7c5b88d710ab535c1b5",
+ "file": "builds/GoldfieldArchitect-0.47.0-windows.zip",
+ "size": 43508257,
+ "sha256": "6adb31a3013c9ed5043845df548407ac3bf9c5b166e46bf29f9789e7f878f130",
+ "exe_size": 111146240,
+ "exe_sha256": "38304ef4f7fd9fa1177899806cc622e93c17fa691aa8bb6d3548a6afdd2bd927",
  "notes": {
   "en": [
-   "Machines no longer drive through water pipes and hoses. Where they have to cross one off the road, the pipe goes under the ground, with gravel over it and posts at the corners.",
-   "Machines steer for a crossing that is there already, and keep their distance when they drive along a pipe.",
-   "They go around electric pumps too, not only around the large diesel ones."
+   "Storms: dark clouds, slanting rain, lightning with thunder that follows later the further away it is, and trees that bend in the wind.",
+   "In the cold a storm is a blizzard. After a shower there may be a rainbow.",
+   "Showers now differ: from drizzle to a downpour. Drops splash on the ground and machines turn on their lights.",
+   "The season screen says when the next storm comes. There you can also choose a storm yourself, and in photo mode too.",
+   "From high above rain and mist are thinner, so you can still run your mine. Flashes of lightning can be turned off in the menu."
   ],
   "nl": [
-   "Machines rijden niet meer door waterleidingen en slangen. Waar ze er buiten de weg een moeten kruisen, gaat de leiding onder de grond door, met grind erover en paaltjes op de hoeken.",
-   "Machines sturen naar een oversteekplaats die er al is, en houden afstand als ze langs een leiding rijden.",
-   "Ook om elektrische pompen rijden ze nu heen, niet alleen om de grote dieselpompen."
+   "Storm: donkere wolken, schuine regen, bliksem met donder die later komt naarmate hij verder weg is, en bomen die buigen in de wind.",
+   "Bij kou is een storm een sneeuwstorm. Na een bui kan er een regenboog staan.",
+   "Buien verschillen nu: van motregen tot stortbui. Druppels spatten op de grond en machines doen hun lichten aan.",
+   "Het seizoenscherm zegt wanneer de volgende storm komt. Daar kun je ook zelf een storm kiezen, en in de fotomodus ook.",
+   "Van bovenaf zijn regen en mist dunner, zodat je je mijn kunt blijven leiden. Lichtflitsen kun je uitzetten in het menu."
   ]
  }
 }
