@@ -1,25 +1,29 @@
-MEYCIQCYJXVDgdImURdSbya8eNjTIcgkwtAqJGTdoX7H0VTC2QIhAIplX8Dn8tCI6irU0v8wsLnKOesiD+c2Hn49Wfg3lzcA
+MEQCIAwabLQndsDnCVo/cFEJWocPTLTawY6M9wD4jIgYIdW/AiBJyNo78NZuCKO+V81RG82kgWei7vdn7yDDNESglgEk4Q==
 {
  "game": "goldfield-architect",
  "channel": "test",
- "version": "0.43.1",
- "serial": 1798618916,
- "date": "2026-12-30",
- "file": "builds/GoldfieldArchitect-0.43.1-windows.zip",
- "size": 43244939,
- "sha256": "6f79fa828fbd061d2282ec8ff87d13a718dbb3c9c7dfe3d976f04e98b382aced",
- "exe_size": 110854576,
- "exe_sha256": "a981a4a83ec34cdfe3d605d5562c8d5bc762efc3838caa1aa8b8b90f182c05aa",
+ "version": "0.44.0",
+ "serial": 1798769954,
+ "date": "2027-01-01",
+ "file": "builds/GoldfieldArchitect-0.44.0-windows.zip",
+ "size": 43419159,
+ "sha256": "fcefb77bfecef0364c7a3c90e1ef9431742b38a946bbaa3581fdf498a48c7c56",
+ "exe_size": 111033320,
+ "exe_sha256": "b38ea01e22da61bf9de9651902bad969f2b8b78a86a206da04723ef58b3d2022",
  "notes": {
   "en": [
-   "A stockpile is mixed now: every bucket holds what the whole heap is made of. Before, a loader could feed the plant bucket after bucket of worthless ground, and the first gold was a matter of luck.",
-   "The gold content of a stockpile counts the waste in it, and loaders pick the heap that really holds the most.",
-   "A bulldozer that finishes a closed cut no longer pushes ground into a ditch beside it."
+   "Somebody sits in the cabs now: drivers work the levers or the wheel, look where they are going and look over the shoulder when they reverse.",
+   "Excavators really dig: the teeth go in steep, run flat through the ground and come up while the bucket closes, and the cab leans along. The last sticky ground gets knocked out of the bucket.",
+   "Wheel loaders push into a heap and roll the bucket back in two bites, and drive off with it just above the ground.",
+   "Hoses over the joints of excavators, loaders and dump trucks bend along.",
+   "Loads in buckets, beds and in front of blades are lumps and stones now, without spikes."
   ],
   "nl": [
-   "Een voorraadberg is nu echt gemengd: in elke bak zit waar de hele berg uit bestaat. Eerst kon een shovel de wasplant bak na bak waardeloze grond voeren, en was het eerste goud een kwestie van geluk.",
-   "Het goudgehalte van een voorraadberg telt het afval mee, en shovels kiezen de berg waar echt het meeste in zit.",
-   "Een bulldozer die een gesloten cut afwerkt, duwt geen grond meer in een sloot ernaast."
+   "Er zit nu iemand in de cabines: bestuurders bedienen de hendels of het stuur, kijken waar ze heen gaan en kijken over hun schouder als ze achteruitrijden.",
+   "Graafmachines graven echt: de tanden gaan er steil in, lopen vlak door de grond en komen omhoog terwijl de bak dichtgaat, en de cabine helt mee. De laatste plakkende grond wordt uit de bak geschud.",
+   "Shovels duwen zich een hoop in, rollen de bak in twee happen terug en rijden weg met de bak net boven de grond.",
+   "Slangen over de gewrichten van graafmachines, shovels en dumptrucks buigen mee.",
+   "De lading in bakken, laadbakken en voor bladen bestaat nu uit kluiten en stenen, zonder punten."
   ]
  }
 }
