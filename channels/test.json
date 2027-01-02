@@ -1,27 +1,27 @@
-MEUCIG5xaLTwEIAZozoaq2t3Avf+bf3PO91g9UvLTEsq4pgLAiEArROFQTxOEzE34bYr5w9YEB9lHNA7zLcOwzqxuSoEpcs=
+MEUCIDGc9yBoyKz+EvqnGkSgXFiKUR9cbIBqccz5bH87j8MgAiEAkRK+h8bnsbz473296lf7TY7e4wogdpbqiTxodR9Wohc=
 {
  "game": "goldfield-architect",
  "channel": "test",
- "version": "0.48.0",
- "serial": 1798841869,
- "date": "2027-01-01",
- "file": "builds/GoldfieldArchitect-0.48.0-windows.zip",
- "size": 50416621,
- "sha256": "a72c195f6aa852b8aa86dddaf3a2527f8cfd2907913d60aad9ed061d27a3f791",
- "exe_size": 134388520,
- "exe_sha256": "b193a6ac94724b1554b065f9d9ea8fac5f91b6080f766ec5803c104970eb7722",
+ "version": "0.48.1",
+ "serial": 1798909737,
+ "date": "2027-01-02",
+ "file": "builds/GoldfieldArchitect-0.48.1-windows.zip",
+ "size": 50085822,
+ "sha256": "8fe32e58c0a9e7d196bccd66761fee6e54d8ed6b39707404600402f9554557c6",
+ "exe_size": 134055848,
+ "exe_sha256": "c4d7ebc40182677d74e5fc9e2a7f7d9cf3a2db73d9d252c870bf55377e4b7708",
  "notes": {
   "en": [
-   "The forest is new, modelled in Blender: spruces with real needles, birches, Scots pines and here and there a dead tree.",
-   "On the forest floor grow ferns, bilberries, young spruces and mushrooms. Stumps, fallen trunks and mossy boulders lie between them.",
-   "Reeds grow along the river, and the rocks there have a new shape.",
-   "Trees bend further in a storm. Rain fades out softly and the leaves in the wind are really leaves."
+   "Small points: the orange arrow over a finished ramp is gone, the line around a pit no longer has gaps, and sharp road bends have a round outer corner.",
+   "Fresh gravel no longer shows a pattern from above, and puddles fade out softly.",
+   "A crossing over a water pipe disappears when no machine has used it for two game days.",
+   "New picture behind the start menu, with the new forest."
   ],
   "nl": [
-   "Het bos is nieuw, gemaakt in Blender: sparren met echte naalden, berken, grove dennen en hier en daar een dode boom.",
-   "Op de bosgrond groeien varens, bosbessen, jonge sparren en paddenstoelen. Daartussen liggen stronken, omgevallen stammen en bemoste keien.",
-   "Langs de rivier groeit riet, en de rotsen daar hebben een nieuwe vorm.",
-   "Bomen buigen verder door in een storm. Regen loopt zacht weg en de blaadjes in de wind zijn echte blaadjes."
+   "Kleine punten: de oranje pijl over een klare oprit is weg, de lijn om een cut heeft geen gaten meer en scherpe wegbochten hebben een ronde buitenhoek.",
+   "Vers grind heeft van bovenaf geen patroon meer, en plassen lopen zacht uit.",
+   "Een oversteekplaats over een waterleiding verdwijnt als er twee speldagen geen machine overheen ging.",
+   "Nieuwe foto achter het startmenu, met het nieuwe bos."
   ]
  }
 }
