@@ -1,27 +1,25 @@
-MEUCIDGc9yBoyKz+EvqnGkSgXFiKUR9cbIBqccz5bH87j8MgAiEAkRK+h8bnsbz473296lf7TY7e4wogdpbqiTxodR9Wohc=
+MEUCIG9B1ZiuA/L16xdJloBLaKCD4MlyOyelb4W20M/1hlz5AiEA5rUJ/SBO6JWxaLaY/INkCJkRYo1RSGYSck2C4sH7WFA=
 {
  "game": "goldfield-architect",
  "channel": "test",
- "version": "0.48.1",
- "serial": 1798909737,
+ "version": "0.49.0",
+ "serial": 1798918971,
  "date": "2027-01-02",
- "file": "builds/GoldfieldArchitect-0.48.1-windows.zip",
- "size": 50085822,
- "sha256": "8fe32e58c0a9e7d196bccd66761fee6e54d8ed6b39707404600402f9554557c6",
- "exe_size": 134055848,
- "exe_sha256": "c4d7ebc40182677d74e5fc9e2a7f7d9cf3a2db73d9d252c870bf55377e4b7708",
+ "file": "builds/GoldfieldArchitect-0.49.0-windows.zip",
+ "size": 50093708,
+ "sha256": "3e2dfc96dae0a056642984ba2350d75938179effdde536650a5637922ddd864a",
+ "exe_size": 134065136,
+ "exe_sha256": "2c7f30e0021f08110cbed75adf817a41a5e219ff587a905452bfee07e640eaa3",
  "notes": {
   "en": [
-   "Small points: the orange arrow over a finished ramp is gone, the line around a pit no longer has gaps, and sharp road bends have a round outer corner.",
-   "Fresh gravel no longer shows a pattern from above, and puddles fade out softly.",
-   "A crossing over a water pipe disappears when no machine has used it for two game days.",
-   "New picture behind the start menu, with the new forest."
+   "Machines drive into a cut over its ramp: no more shortcuts over the sloping sides, not when they dodge somebody either",
+   "Inside a cut they go around steep edges and follow the digging",
+   "A truck prefers a place at the excavator that it can back up to without a drop"
   ],
   "nl": [
-   "Kleine punten: de oranje pijl over een klare oprit is weg, de lijn om een cut heeft geen gaten meer en scherpe wegbochten hebben een ronde buitenhoek.",
-   "Vers grind heeft van bovenaf geen patroon meer, en plassen lopen zacht uit.",
-   "Een oversteekplaats over een waterleiding verdwijnt als er twee speldagen geen machine overheen ging.",
-   "Nieuwe foto achter het startmenu, met het nieuwe bos."
+   "Machines rijden over de oprit een cut in: niet meer binnendoor over de schuine kanten, ook niet als ze voor iemand uitwijken",
+   "In een cut rijden ze om steile randen heen, ook als er verder gegraven wordt",
+   "Een truck kiest bij de graafmachine liever een plek waar hij zonder afgrond achteruit naartoe kan"
   ]
  }
 }
